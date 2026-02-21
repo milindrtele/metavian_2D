@@ -1,0 +1,1031 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Metavian Technologies - AR, VR & Spatial Computing Partner. We specialize in creating immersive experiences that blend the physical and digital worlds. Our expertise in augmented reality (AR), virtual reality (VR), and spatial computing allows us to deliver innovative solutions for various industries, including education, healthcare, and retail. With a focus on cutting-edge technology and user-centric design, we help businesses harness the power of AR and VR to engage their audiences and drive growth." />
+  <meta name="keywords" content="bootstrap 5, business, corporate, creative, gulp, marketing, minimal, modern, multipurpose, one page, responsive, saas, sass, seo, startup, html5 template, site template" />
+  <meta name="author" content="elemis" />
+  <title>Metavian Technologies - AR, VR & Spatial Computing Partner.</title>
+  <link rel="shortcut icon" href="./assets/img/metavian-Logo_favicon.png" />
+  <link rel="stylesheet" href="./assets/css/plugins.css" />
+  <link rel="stylesheet" href="./assets/css/style.css" />
+  <!-- Add icon library -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+  <!-- AOS animations -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <!-- jquery -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <!-- jquery scrollify -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/scrollify/1.0.21/jquery.scrollify.min.js" integrity="sha512-UyX8JsMsNRW1cYl8BoxpcamonpwU2y7mSTsN0Z52plp7oKo1u92Xqfpv6lOlTyH3yiMXK+gU1jw0DVCsPTfKew==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollToPlugin.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/TextPlugin.min.js"></script>
+  <!-- swiper stylesheet -->
+  <!-- <link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+/> -->
+  <!-- swiper script -->
+  <!-- <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script> -->
+</head>
+
+<body>
+  <div class="content-wrapper">
+    <!-- header -->
+    <header class="wrapper position-relative bg-soft-primary">
+      <nav class="navbar navbar_border position-fixed navbar-expand-lg fancy navbar-light caret-none fixed">
+        <div class="position-absolute bottom-0 w-100 h-100 left-0 navbar_opacity" id="navbar_bg"></div>
+        <div class="container">
+          <div class="navbar-collapse-wrapper position-relative d-flex flex-row flex-nowrap w-100 justify-content-between align-items-center">
+            <div class="navbar-brand w-100 zindex-1">
+              <a href="./index.html">
+                <img class="logo z-3" src="./assets/img/268x52_Logo_Green.png" srcset="./assets/img/268x52_Logo_Green.png 2x" alt="Metavian Logo" />
+              </a>
+            </div>
+            <div class="d-flex flex-row align-items-center zindex-1">
+              <div class="navbar-collapse offcanvas offcanvas-nav offcanvas-start">
+                <!-- <div class="offcanvas-header d-lg-none">
+              <a href="./index.html">
+                <img
+                  class="logo"
+                  src="./assets/img/268x52_Logo_white.png"
+                  srcset="./assets/img/268x52_Logo_white.png 2x"
+                  alt=""
+                />
+              </a>
+              <button
+                type="button"
+                class="btn-close btn-close-white"
+                data-bs-dismiss="offcanvas"
+                aria-label="Close"
+              ></button>
+            </div> -->
+                <div class="offcanvas-body ms-lg-auto d-flex flex-column h-100 pt-4 pt-md-0">
+                  <div style="left: 0" class="position-absolute top-0 bg-primary_black w-100 h-100 d-block d-lg-none opacity-50"></div>
+                  <ul class="navbar-nav d-flex">
+                    <li class="nav-item dropdown pointer">
+                      <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown">About Us</a>
+                      <ul class="dropdown-menu">
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="about-us.html#ourstory">Our Story </a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="about-us.html#visionmission">Mission & Vision</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="about-us.html#whymetavian">Why Metavian</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="about-us.html#ourteam">Team</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="about-us.html#spatialcomputing">Spacial Computing</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="about-us.html#ourservices">Our Services</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" target="_blank" href="https://forms.gle/722KyWjghTCBMWks6">Contact Us </a>
+                        </li>
+                      </ul>
+                    </li>
+                    <li class="nav-item dropdown pointer">
+                      <a href="whatwedo.html" class="nav-link whatwedo" data-bs-toggle="">Our Services</a>
+                    </li>
+                    <li class="nav-item dropdown pointer">
+                      <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Use Cases</a>
+                      <ul class="dropdown-menu">
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="index.html#MetaRealty">MetaRealty</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="index.html#gmc_car">3D Car Configurator</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="index.html#Virtual_Fashion">Fashion-IX</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="index.html#Virtual_Mart">Virtual Mart</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="index.html#InteractiveVR">Virtual Experience Center</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="index.html#ArCampaignPro">AR Campaign Pro</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="index.html#VirtualMuseum">Virtual Museum</a>
+                        </li>
+                      </ul>
+                    </li>
+                    <li class="nav-item dropdown pointer">
+                      <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Technology</a>
+                      <ul class="dropdown-menu">
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="technology.html">Augmented reality</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="technology.html#Virtual_Reality">Virtual Reality</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="technology.html#Digital_Twin">Digital Twin</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="technology.html#Unity_UnReal">Unreal / Unity</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="technology.html#ThreeJS">Three.js</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="technology.html#Babylonjs">Babylon.js</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="technology.html#Artificial_Intelligence">AI & ML</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="technology.html#Web_AR">Web AR</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="technology.html#VisionOS">Vision OS</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="technology.html#Oculus">Oculus</a>
+                        </li>
+                      </ul>
+                    </li>
+                    <li class="nav-item dropdown pointer">
+                      <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Careers</a>
+                      <ul class="dropdown-menu">
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="career.html#position_dpdn">Job Openings </a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="blog.html">Blogs </a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="career.html#position_dpdn">Internships</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="career.html#employees">Employee Stories</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="career.html#contact">Submission </a>
+                        </li>
+                      </ul>
+                    </li>
+                    <li class="nav-item dropdown pointer">
+                      <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Resources</a>
+                      <ul class="dropdown-menu">
+                        <li class="dropdown dropdown-submenu dropend">
+                          <a class="dropdown-item dropdown-toggle" data-bs-toggle="dropdown">Photo Gallery</a>
+                          <ul class="dropdown-menu">
+                            <li class="nav-item">
+                              <a class="dropdown-item" href="gallery.html">Events</a>
+                            </li>
+                            <li class="nav-item">
+                              <a class="dropdown-item" href="gallery.html">Office Life</a>
+                            </li>
+                          </ul>
+                        </li>
+                        <li class="dropdown dropdown-submenu dropend">
+                          <a class="dropdown-item dropdown-toggle" data-bs-toggle="dropdown">Press</a>
+                          <ul class="dropdown-menu">
+                            <li class="nav-item">
+                              <a style="color: #999" class="dropdown-item">News Articles</a>
+                            </li>
+                            <li class="nav-item">
+                              <a style="color: #999" class="dropdown-item">Media Coverage</a>
+                            </li>
+                            <li class="nav-item">
+                              <a style="color: #999" class="dropdown-item">Press Release</a>
+                            </li>
+                          </ul>
+                        </li>
+                        <li class="dropdown dropdown-submenu dropend">
+                          <a class="dropdown-item dropdown-toggle" data-bs-toggle="dropdown">Events/Workshops</a>
+                          <ul class="dropdown-menu">
+                            <li class="nav-item">
+                              <a class="dropdown-item" style="color: #999">Upcoming Events</a>
+                            </li>
+                            <li class="nav-item">
+                              <a class="dropdown-item" style="color: #999">Past Events</a>
+                            </li>
+                            <li class="nav-item">
+                              <a class="dropdown-item" style="color: #999">Registration</a>
+                            </li>
+                          </ul>
+                        </li>
+                        <li class="dropdown dropdown-submenu dropend">
+                          <a class="dropdown-item dropdown-toggle" data-bs-toggle="dropdown">Downloads</a>
+                          <ul class="dropdown-menu">
+                            <li class="nav-item">
+                              <a class="dropdown-item" href="download.html">Brochure</a>
+                            </li>
+                            <li class="nav-item">
+                              <a class="dropdown-item" href="download.html">Whitepapers</a>
+                            </li>
+                            <li class="nav-item">
+                              <a class="dropdown-item" href="download.html">eBooks</a>
+                            </li>
+                          </ul>
+                        </li>
+                      </ul>
+                    </li>
+                    <li class="nav-item d-flex align-items-center z-index1 py-3 py-lg-0">
+                      <a target="_blank" href="https://calendly.com/we-metanerds/live-product-demo?month=2024-07" class="fs-15 px-3 py-1 header_btn text-black pointer">Schedule a Demo</a>
+                    </li>
+                  </ul>
+                  <!-- /.navbar-nav -->
+                  <div class="offcanvas-footer d-lg-none">
+                    <div>
+                      <a href="mailto:first.last@email.com" class="link-inverse mt-2 text-white position-relative z-1">we@metavian.tech</a>
+                      <p class="text-white position-relative z-1 mb-4"> (+91) 98208 10222 </p>
+                      <nav class="nav social social-white">
+                        <a target="_blank" href="https://x.com/i/flow/login?redirect_after_login=%2FWeMetanerds"><i class="uil uil-x-twitter"></i></a>
+                        <a target="_blank" href="https://www.facebook.com/metaviantech"><i class="uil uil-facebook-f"></i></a>
+                        <a target="_blank" href="https://www.linkedin.com/company/metavian-technologies/"><i class="uil uil-linkedin"></i></a>
+                        <a target="_blank" href="https://www.instagram.com/metaviantech/"><i class="uil uil-instagram"></i></a>
+                        <a target="_blank" href="https://www.youtube.com/@metaviantechnologies"><i class="uil uil-youtube"></i></a>
+                      </nav>
+                      <!-- /.social -->
+                    </div>
+                  </div>
+                  <!-- /.offcanvas-footer -->
+                </div>
+                <!-- /.offcanvas-body -->
+              </div>
+              <!-- /.navbar-collapse -->
+              <div class="navbar-other d-sm-flex d-lg-none w-100 d-flex ms-lg-8">
+                <ul class="navbar-nav flex-row align-items-center ms-auto">
+                  <li class="nav-item d-lg-none">
+                    <button class="hamburger offcanvas-nav-btn">
+                      <span></span>
+                      <span></span>
+                      <span></span>
+                    </button>
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <!-- /.navbar-other -->
+          </div>
+          <!-- /.navbar-collapse-wrapper -->
+          <!-- <div class="nav_menu position-absolute h-75 bg-white">
+        <p>menu</p>
+      </div> -->
+        </div>
+        <!-- <div class="menu_bar w-100 h-50 position-absolute bg-white left-0">
+      <h1>menu bar</h1>
+    </div> -->
+        <!-- /.container -->
+      </nav>
+      <!-- /.navbar -->
+    </header>
+    <script>
+      // const hamburger_wrapper = document.querySelector(".hamburger");
+      // hamburger_wrapper.addEventListener("click", () => {
+      //   hamburger_wrapper.classList.toggle("active");
+      // });
+      const offcanvas = document.querySelector(".offcanvas");
+      const backdrop = document.querySelector(".offcanvas-backdrop");
+      const hamburger = document.querySelector(".hamburger");
+      const hambar = document.querySelectorAll(".hamburger span");
+      const navbar = document.getElementById("navbar_bg");
+      const logo = document.querySelector(".logo");
+      const logosrc = "./assets/img/268x52_Logo_Green.png";
+      // hamburger.addEventListener("click", function () {
+      //   hamburger.classList.toggle("active");
+      // });
+      // Function to remove 'active' class when 'show' class is removed from offcanvas
+      const handleOffcanvasState = () => {
+        if (!offcanvas.classList.contains("show")) {
+          hamburger.classList.toggle("active");
+          if (window.scrollY > 50 && navbar.classList.contains("scrolled")) {
+            return;
+          }
+          navbar.classList.toggle("scrolled");
+          // hambar.forEach((bar) => bar.classList.toggle("hamburger_change"));
+          // logo.src = logosrc;
+        }
+        // else if (!navbar[1].classList.contains("hamburger_change")) {
+        // navbar.classList.remove("scrolled");
+        // hambar.forEach((bar) => bar.classList.remove("hamburger_change"));
+        // navbar.classList.remove("scrolled");
+        // hambar.forEach((bar) => bar.classList.remove("hamburger_change"));
+        // }
+      };
+      // Listen for class changes to the offcanvas element
+      const observer = new MutationObserver(handleOffcanvasState);
+      // Observe changes in attributes (like class) of the offcanvas element
+      observer.observe(offcanvas, {
+        attributes: true,
+        attributeFilter: ["class"]
+      });
+      // Get the navbar element
+      // Function to check if the page is scrolled
+      window.addEventListener("scroll", function() {
+        if (window.scrollY > 50) {
+          navbar.classList.add("scrolled");
+          // hambar.forEach((bar) => bar.classList.add("hamburger_change"));
+        } else if (!offcanvas.classList.contains("show")) {
+          navbar.classList.remove("scrolled");
+          // hambar.forEach((bar) => bar.classList.remove("hamburger_change"));
+        }
+      });
+    </script>
+    <!-- /header -->
+    <section class="wrapper bg-soft-primary pt-18 pb-10">
+      <div class="container">
+        <div>
+          <h1 class="fs-40"> Explore the Future with Virtual Reality and Spatial Computing </h1>
+          <h2>Welcome to the World of Immersive Technology</h2>
+          <p> At Metavian, we are at the forefront of the technological revolution, leveraging Virtual Reality (VR), Spatial Computing, and Digital Twin Technology to transform industries and redefine experiences. Our advanced solutions enable users to interact with digital content in ways that were previously unimaginable. </p>
+        </div>
+        <div id="Virtual_Reality" class="row gx-lg-8 gx-xl-12 py-2 gy-10 align-items-center">
+          <div class="col-lg-6 position-relative order-lg-2">
+            <div class="shape bg-dot primary rellax w-16 h-20" data-rellax-speed="1" style="top: 3rem; left: 5.5rem"></div>
+            <div class="overlap-grid overlap-grid-2">
+              <div class="item">
+                <figure class="rounded shadow">
+                  <img src="./assets/img/technology/Virtual-Reality/virtual-reality.jpg" srcset="
+                        ./assets/img/technology/Virtual-Reality/virtual-reality.jpg
+                      " alt="" />
+                </figure>
+              </div>
+              <div class="item">
+                <figure class="rounded shadow">
+                  <img src="./assets/img/technology/Virtual-Reality/virtual-reality1.jpg" srcset="
+                        ./assets/img/technology/Virtual-Reality/virtual-reality1.jpg
+                      " alt="" />
+                </figure>
+              </div>
+            </div>
+          </div>
+          <!--/column -->
+          <div class="col-lg-6 py-4">
+            <!-- <img
+                src="./assets/img/icons/lineal/megaphone.svg"
+                class="svg-inject icon-svg icon-svg-md mb-4"
+                alt=""
+              /> -->
+            <h2 class="display-4">Virtual Reality (VR)</h2>
+            <!-- <div class="row gy-3 gx-xl-8"> -->
+            <div class="col-xl-12 mb-3">
+              <p class="mb-3 fs-19">Immersive Experiences</p>
+              <ul class="icon-list bullet-bg bullet-soft-primary mb-0">
+                <li>
+                  <span><i class="uil uil-check"></i></span><span> 360-Degree Video: Step into a fully immersive environment where you can look around in all directions and feel as if you are truly there. </span>
+                </li>
+                <li class="mt-3">
+                  <span><i class="uil uil-check"></i></span><span> VR Simulations: Experience realistic simulations for training, education, and entertainment, providing unparalleled realism and engagement.</span>
+                </li>
+                <li class="mt-3">
+                  <span><i class="uil uil-check"></i></span><span>Interactive VR: Engage with virtual environments through touch, movement, and voice, creating interactive experiences that respond to your actions.</span>
+                </li>
+              </ul>
+            </div>
+            <!--/column -->
+            <div class="col-xl-12">
+              <p class="mb-3 fs-19">VR Applications</p>
+              <ul class="icon-list bullet-bg bullet-soft-primary mb-0">
+                <li>
+                  <span><i class="uil uil-check"></i></span><span>Real Estate and Architecture: Walk through properties and architectural designs before they are built, enabling better decision-making and visualization.</span>
+                </li>
+                <li class="mt-3">
+                  <span><i class="uil uil-check"></i></span><span>Healthcare: Utilize VR for medical training, therapy, and patient education, enhancing the quality of care.</span>
+                </li>
+                <li class="mt-3">
+                  <span><i class="uil uil-check"></i></span><span> Entertainment and Gaming: Dive into immersive worlds with cutting-edge VR games and entertainment experiences.</span>
+                </li>
+              </ul>
+            </div>
+            <!-- </div> -->
+            <!--/.row -->
+          </div>
+          <!--/column -->
+        </div>
+        <div id="Spatial_Computing" class="row gx-lg-8 gx-xl-12 py-2 gy-10 align-items-center">
+          <!--/column -->
+          <div class="col-lg-6 py-4 order-lg-2">
+            <h2 class="display-4">Spatial Computing</h2>
+            <!-- <div class="row gy-3 gx-xl-8"> -->
+            <div class="col-xl-12 mb-3">
+              <p class="mb-3 fs-19">Enhanced Interaction</p>
+              <ul class="icon-list bullet-bg bullet-soft-primary mb-0">
+                <li>
+                  <span><i class="uil uil-check"></i></span><span> Augmented Reality (AR): Overlay digital information onto the real world, providing enhanced navigation, education, and entertainment experiences. </span>
+                </li>
+                <li class="mt-3">
+                  <span><i class="uil uil-check"></i></span><span> Mixed Reality (MR): Blend the physical and digital worlds, allowing for interactions with both real and virtual objects simultaneously. </span>
+                </li>
+                <li class="mt-3">
+                  <span><i class="uil uil-check"></i></span><span>Spatial Mapping: Create detailed 3D maps of environments for navigation, planning, and augmented experiences.</span>
+                </li>
+              </ul>
+            </div>
+            <!--/column -->
+            <div class="col-xl-12">
+              <p class="mb-3 fs-19">Spatial Computing Applications</p>
+              <ul class="icon-list bullet-bg bullet-soft-primary mb-0">
+                <li>
+                  <span><i class="uil uil-check"></i></span><span>Retail and E-commerce: Use AR to visualize products in your home before purchasing, and create immersive shopping experiences. </span>
+                </li>
+                <li class="mt-3">
+                  <span><i class="uil uil-check"></i></span><span>Industrial Design and Manufacturing: Enhance design and production processes with spatial visualization and real-time collaboration. </span>
+                </li>
+                <li class="mt-3">
+                  <span><i class="uil uil-check"></i></span><span> Education and Training: Provide interactive and engaging learning experiences that adapt to the user's environment and actions.</span>
+                </li>
+              </ul>
+            </div>
+            <!-- </div> -->
+            <!--/.row -->
+          </div>
+          <div class="col-lg-6 position-relative">
+            <div class="shape bg-dot primary rellax w-16 h-20" data-rellax-speed="1" style="top: 3rem; left: 5.5rem"></div>
+            <div class="overlap-grid overlap-grid-2">
+              <div class="item">
+                <figure class="rounded shadow">
+                  <img src="./assets/img/technology/Spatial-Computing/Spatial-Computing1.jpg" srcset="
+                        ./assets/img/technology/Spatial-Computing/Spatial-Computing1.jpg
+                      " alt="" />
+                </figure>
+              </div>
+              <div class="item">
+                <figure class="rounded shadow">
+                  <img src="./assets/img/technology/Spatial-Computing/Spatial-Computing2.jpg" srcset="
+                        ./assets/img/technology/Spatial-Computing/Spatial-Computing2.jpg
+                      " alt="" />
+                </figure>
+              </div>
+            </div>
+          </div>
+          <!--/column -->
+        </div>
+        <div id="Digital_Twin" class="row gx-lg-8 gx-xl-12 py-2 gy-10 align-items-center">
+          <div class="col-lg-6 position-relative order-lg-2">
+            <div class="shape bg-dot primary rellax w-16 h-20" data-rellax-speed="1" style="top: 3rem; left: 5.5rem"></div>
+            <div class="overlap-grid overlap-grid-2">
+              <div class="item">
+                <figure class="rounded shadow">
+                  <img src="./assets/img/technology/Digital-Twin/digital-twin.jpg" srcset="
+                        ./assets/img/technology/Digital-Twin/digital-twin.jpg
+                      " alt="" />
+                </figure>
+              </div>
+              <div class="item">
+                <figure class="rounded shadow">
+                  <img src="./assets/img/technology/Digital-Twin/digital-twin1.jpg" srcset="
+                        ./assets/img/technology/Digital-Twin/digital-twin1.jpg
+                      " alt="" />
+                </figure>
+              </div>
+            </div>
+          </div>
+          <!--/column -->
+          <div class="col-lg-6 py-4">
+            <h2 class="display-4">Digital Twin</h2>
+            <!-- <div class="row gy-3 gx-xl-8"> -->
+            <div class="col-xl-12 mb-3">
+              <p class="mb-3 fs-19">Digital Replicas</p>
+              <ul class="icon-list bullet-bg bullet-soft-primary mb-0">
+                <li>
+                  <span><i class="uil uil-check"></i></span><span> Real-Time Monitoring: Create digital replicas of physical assets that provide real-time data for monitoring and analysis. </span>
+                </li>
+                <li class="mt-3">
+                  <span><i class="uil uil-check"></i></span><span> Predictive Maintenance: Use digital twins to predict maintenance needs and prevent downtime through data-driven insights. </span>
+                </li>
+                <li class="mt-3">
+                  <span><i class="uil uil-check"></i></span><span>Optimization: Optimize performance by simulating different scenarios and making adjustments in the digital twin before applying them to the real asset.</span>
+                </li>
+              </ul>
+            </div>
+            <!--/column -->
+            <div class="col-xl-12">
+              <p class="mb-3 fs-19">Digital Twin Applications</p>
+              <ul class="icon-list bullet-bg bullet-soft-primary mb-0">
+                <li>
+                  <span><i class="uil uil-check"></i></span><span>Smart Cities: Manage and optimize urban infrastructure by creating digital twins of cities and their components. </span>
+                </li>
+                <li class="mt-3">
+                  <span><i class="uil uil-check"></i></span><span>Manufacturing: Improve efficiency and reduce costs by simulating production processes and identifying bottlenecks. </span>
+                </li>
+                <li class="mt-3">
+                  <span><i class="uil uil-check"></i></span><span> Healthcare: Develop personalized treatment plans and improve patient outcomes by creating digital twins of human organs and systems.</span>
+                </li>
+              </ul>
+            </div>
+            <!-- </div> -->
+            <!--/.row -->
+          </div>
+          <!--/column -->
+        </div>
+        <div id="Artificial_Intelligence" class="row gx-lg-8 gx-xl-12 py-2 gy-10 align-items-center">
+          <div class="col-lg-6 position-relative">
+            <div class="shape bg-dot primary rellax w-16 h-20" data-rellax-speed="1" style="top: 3rem; left: 5.5rem"></div>
+            <div class="overlap-grid overlap-grid-2">
+              <div class="item">
+                <figure class="rounded shadow">
+                  <img src="./assets/img/technology/AI/AI2.jpg" srcset="./assets/img/technology/AI/AI2.jpg" alt="" />
+                </figure>
+              </div>
+              <div class="item">
+                <figure class="rounded shadow">
+                  <img src="./assets/img/technology/AI/AI.jpg" srcset="./assets/img/technology/AI/AI.jpg" alt="" />
+                </figure>
+              </div>
+            </div>
+          </div>
+          <!--/column -->
+          <div class="col-lg-6 py-4 order-lg-2">
+            <h2 class="display-4">Artificial Intelligence</h2>
+            <!-- <div class="row gy-3 gx-xl-8"> -->
+            <div class="col-xl-12 mb-3">
+              <p class="mb-3 fs-19">AI Integration</p>
+              <ul class="icon-list bullet-bg bullet-soft-primary mb-0">
+                <li>
+                  <span><i class="uil uil-check"></i></span><span> AI-Powered Avatars: Interact with realistic digital avatars that use AI to enhance engagement and provide personalized experiences. </span>
+                </li>
+                <li class="mt-3">
+                  <span><i class="uil uil-check"></i></span><span> Machine Learning: Analyze user behavior and adapt experiences in real-time to create more intuitive and responsive applications. </span>
+                </li>
+              </ul>
+            </div>
+            <!--/column -->
+            <div class="col-xl-12">
+              <p class="mb-3 fs-19">Advanced Hardware</p>
+              <ul class="icon-list bullet-bg bullet-soft-primary mb-0">
+                <li>
+                  <span><i class="uil uil-check"></i></span><span>VR Headsets: High-resolution, comfortable headsets that offer immersive visuals and reduce motion sickness. </span>
+                </li>
+                <li class="mt-3">
+                  <span><i class="uil uil-check"></i></span><span>AR Glasses: Lightweight, stylish glasses that seamlessly integrate digital information into the real world. </span>
+                </li>
+                <li class="mt-3">
+                  <span><i class="uil uil-check"></i></span><span> Haptic Feedback Devices: Experience touch and physical sensations in virtual environments, enhancing realism and immersion.</span>
+                </li>
+              </ul>
+            </div>
+            <!-- </div> -->
+            <!--/.row -->
+          </div>
+          <!--/column -->
+        </div>
+        <div id="Unity_UnReal" class="row gx-lg-8 gx-xl-12 py-2 gy-10 align-items-center">
+          <div class="col-lg-6 position-relative order-lg-2">
+            <div class="shape bg-dot primary rellax w-16 h-20" data-rellax-speed="1" style="top: 3rem; left: 5.5rem"></div>
+            <div class="overlap-grid overlap-grid-2">
+              <div class="item">
+                <figure class="rounded shadow">
+                  <img src="./assets/img/technology/UnReal-Unity/UnReal-Unity1.jpg" srcset="
+                        ./assets/img/technology/UnReal-Unity/UnReal-Unity1.jpg
+                      " alt="" />
+                </figure>
+              </div>
+              <div class="item">
+                <figure class="rounded shadow">
+                  <img src="./assets/img/technology/UnReal-Unity/UnReal-Unity.jpg" srcset="
+                        ./assets/img/technology/UnReal-Unity/UnReal-Unity.jpg
+                      " alt="" />
+                </figure>
+              </div>
+            </div>
+          </div>
+          <!--/column -->
+          <div class="col-lg-6 py-4">
+            <h2 class="display-4">Unity / UnReal</h2>
+            <!-- <div class="row gy-3 gx-xl-8"> -->
+            <div class="col-xl-12 mb-3">
+              <p class="mb-3 fs-19">Game Development Engines</p>
+              <ul class="icon-list bullet-bg bullet-soft-primary mb-0">
+                <li>
+                  <span><i class="uil uil-check"></i></span><span> Comprehensive Toolsets: Provide tools for developing 2D, 3D, VR, and AR applications. </span>
+                </li>
+                <li class="mt-3">
+                  <span><i class="uil uil-check"></i></span><span> Cross-Platform Support: Allows development for multiple platforms, including PC, consoles, mobile, and VR/AR. </span>
+                </li>
+              </ul>
+            </div>
+            <!--/column -->
+            <div class="col-xl-12">
+              <p class="mb-3 fs-19">Immersive Experiences</p>
+              <ul class="icon-list bullet-bg bullet-soft-primary mb-0">
+                <li>
+                  <span><i class="uil uil-check"></i></span><span>Training and Simulations: Applied in military, medical, and industrial training programs. </span>
+                </li>
+                <li class="mt-3">
+                  <span><i class="uil uil-check"></i></span><span>Real-Time Rendering: Used in film, animation, and architectural visualization for real-time rendering and simulations. </span>
+                </li>
+                <li class="mt-3">
+                  <span><i class="uil uil-check"></i></span><span> Interactive Experiences: Create immersive marketing and educational applications. </span>
+                </li>
+              </ul>
+            </div>
+            <!-- </div> -->
+            <!--/.row -->
+          </div>
+          <!--/column -->
+        </div>
+        <div id="BabylonJS" class="row gx-lg-8 gx-xl-12 py-2 gy-10 align-items-center">
+          <div class="col-lg-6 position-relative">
+            <div class="shape bg-dot primary rellax w-16 h-20" data-rellax-speed="1" style="top: 3rem; left: 5.5rem"></div>
+            <div class="overlap-grid overlap-grid-2">
+              <div class="item">
+                <figure class="rounded shadow">
+                  <img src="./assets/img/technology/BabylonJS/BabylonJS1.jpg" srcset="./assets/img/technology/BabylonJS/BabylonJS1.jpg" alt="" />
+                </figure>
+              </div>
+              <div class="item">
+                <figure class="rounded shadow">
+                  <img src="./assets/img/technology/BabylonJS/BabylonJS.jpg" srcset="./assets/img/technology/BabylonJS/BabylonJS.jpg" alt="" />
+                </figure>
+              </div>
+            </div>
+          </div>
+          <!--/column -->
+          <div class="col-lg-6 py-4 order-lg-2">
+            <h2 class="display-4">Babylon.JS</h2>
+            <!-- <div class="row gy-3 gx-xl-8"> -->
+            <div class="col-xl-12 mb-3">
+              <p class="mb-3 fs-19">3D Graphics Library for Web</p>
+              <ul class="icon-list bullet-bg bullet-soft-primary mb-0">
+                <li>
+                  <span><i class="uil uil-check"></i></span><span> WebGL-Based: A JavaScript library that uses WebGL to create 3D graphics in web browsers. </span>
+                </li>
+                <li class="mt-3">
+                  <span><i class="uil uil-check"></i></span><span> Ease of Use: Simplifies the process of creating and displaying 3D content on the web. </span>
+                </li>
+                <li class="mt-3">
+                  <span><i class="uil uil-check"></i></span><span> Interactivity: Supports animations, interactions, and rendering complex scenes. </span>
+                </li>
+              </ul>
+            </div>
+            <!--/column -->
+            <div class="col-xl-12">
+              <p class="mb-3 fs-19">Applications and Benefits</p>
+              <ul class="icon-list bullet-bg bullet-soft-primary mb-0">
+                <li>
+                  <span><i class="uil uil-check"></i></span><span>Web Visualizations: Used for interactive 3D data visualizations and graphical content on websites. </span>
+                </li>
+                <li class="mt-3">
+                  <span><i class="uil uil-check"></i></span><span>Game Development: Allows for the creation of browser-based 3D games. </span>
+                </li>
+                <li class="mt-3">
+                  <span><i class="uil uil-check"></i></span><span> Educational Tools: Enables the development of interactive educational simulations and models. </span>
+                </li>
+              </ul>
+            </div>
+            <!-- </div> -->
+            <!--/.row -->
+          </div>
+          <!--/column -->
+        </div>
+        <div id="ThreeJS" class="row gx-lg-8 gx-xl-12 py-2 gy-10 align-items-center">
+          <div class="col-lg-6 position-relative order-lg-2">
+            <div class="shape bg-dot primary rellax w-16 h-20" data-rellax-speed="1" style="top: 3rem; left: 5.5rem"></div>
+            <div class="overlap-grid overlap-grid-2">
+              <div class="item">
+                <figure class="rounded shadow">
+                  <img src="./assets/img/technology/ThreeJS/ThreeJS1.jpg" srcset="./assets/img/technology/ThreeJS/ThreeJS1.jpg" alt="" />
+                </figure>
+              </div>
+              <div class="item">
+                <figure class="rounded shadow">
+                  <img src="./assets/img/technology/ThreeJS/ThreeJS2.jpg" srcset="./assets/img/technology/ThreeJS/ThreeJS2.jpg" alt="" />
+                </figure>
+              </div>
+            </div>
+          </div>
+          <!--/column -->
+          <div class="col-lg-6 py-4">
+            <h2 class="display-4">Three.JS</h2>
+            <!-- <div class="row gy-3 gx-xl-8"> -->
+            <div class="col-xl-12 mb-3">
+              <p class="mb-3 fs-19">3D Graphics Library for Web</p>
+              <ul class="icon-list bullet-bg bullet-soft-primary mb-0">
+                <li>
+                  <span><i class="uil uil-check"></i></span><span> WebGL-Based: A JavaScript library that uses WebGL to create 3D graphics in web browsers. </span>
+                </li>
+                <li class="mt-3">
+                  <span><i class="uil uil-check"></i></span><span> Ease of Use: Simplifies the process of creating and displaying 3D content on the web. </span>
+                </li>
+                <li class="mt-3">
+                  <span><i class="uil uil-check"></i></span><span> Interactivity: Supports animations, interactions, and rendering complex scenes. </span>
+                </li>
+              </ul>
+            </div>
+            <!--/column -->
+            <div class="col-xl-12">
+              <p class="mb-3 fs-19">Applications and Benefits</p>
+              <ul class="icon-list bullet-bg bullet-soft-primary mb-0">
+                <li>
+                  <span><i class="uil uil-check"></i></span><span>Web Visualizations: Used for interactive 3D data visualizations and graphical content on websites. </span>
+                </li>
+                <li class="mt-3">
+                  <span><i class="uil uil-check"></i></span><span>Game Development: Allows for the creation of browser-based 3D games. </span>
+                </li>
+                <li class="mt-3">
+                  <span><i class="uil uil-check"></i></span><span> Educational Tools: Enables the development of interactive educational simulations and models. </span>
+                </li>
+              </ul>
+            </div>
+            <!-- </div> -->
+            <!--/.row -->
+          </div>
+          <!--/column -->
+        </div>
+        <div id="Web_AR" class="row gx-lg-8 gx-xl-12 py-2 gy-10 align-items-center">
+          <div class="col-lg-6 position-relative">
+            <div class="shape bg-dot primary rellax w-16 h-20" data-rellax-speed="1" style="top: 3rem; left: 5.5rem"></div>
+            <div class="overlap-grid overlap-grid-2">
+              <div class="item">
+                <figure class="rounded shadow">
+                  <img src="./assets/img/technology/WebAR/WebAR1.jpg" srcset="./assets/img/technology/WebAR/WebAR1.jpg" alt="" />
+                </figure>
+              </div>
+              <div class="item">
+                <figure class="rounded shadow">
+                  <img src="./assets/img/technology/WebAR/WebAR.jpg" srcset="./assets/img/technology/WebAR/WebAR.jpg" alt="" />
+                </figure>
+              </div>
+            </div>
+          </div>
+          <!--/column -->
+          <div class="col-lg-6 py-4 order-lg-2">
+            <h2 class="display-4">Web AR</h2>
+            <!-- <div class="row gy-3 gx-xl-8"> -->
+            <div class="col-xl-12 mb-3">
+              <p class="mb-3 fs-19">Augmented Reality on the Web</p>
+              <ul class="icon-list bullet-bg bullet-soft-primary mb-0">
+                <li>
+                  <span><i class="uil uil-check"></i></span><span> Browser-Based AR: Delivers AR experiences directly through web browsers without needing special apps. </span>
+                </li>
+                <li class="mt-3">
+                  <span><i class="uil uil-check"></i></span><span> Accessibility: Easily accessible on various devices, including smartphones and tablets. </span>
+                </li>
+              </ul>
+            </div>
+            <!--/column -->
+          </div>
+          <!--/column -->
+        </div>
+        <div id="VisionOS" class="row gx-lg-8 gx-xl-12 py-2 gy-10 align-items-center">
+          <div class="col-lg-6 position-relative order-lg-2">
+            <div class="shape bg-dot primary rellax w-16 h-20" data-rellax-speed="1" style="top: 3rem; left: 5.5rem"></div>
+            <div class="overlap-grid overlap-grid-2">
+              <div class="item">
+                <figure class="rounded shadow">
+                  <img src="./assets/img/technology/VisionOS/VisionOS1.jpg" srcset="./assets/img/technology/VisionOS/VisionOS1.jpg" alt="" />
+                </figure>
+              </div>
+              <div class="item">
+                <figure class="rounded shadow">
+                  <img src="./assets/img/technology/VisionOS/VisionOS.jpg" srcset="./assets/img/technology/VisionOS/VisionOS.jpg" alt="" />
+                </figure>
+              </div>
+            </div>
+          </div>
+          <!--/column -->
+          <div class="col-lg-6 py-4">
+            <h2 class="display-4">VisionOS</h2>
+            <!-- <div class="row gy-3 gx-xl-8"> -->
+            <div class="col-xl-12 mb-3">
+              <p class="mb-3 fs-19"> Operating System for Vision-Centric Devices </p>
+              <ul class="icon-list bullet-bg bullet-soft-primary mb-0">
+                <li>
+                  <span><i class="uil uil-check"></i></span><span> Optimized for Visual Data: Designed to handle and process large amounts of visual information efficiently. </span>
+                </li>
+                <li class="mt-3">
+                  <span><i class="uil uil-check"></i></span><span> Integration with Hardware: Seamlessly integrates with vision-centric devices like smart glasses and AR/VR headsets. </span>
+                </li>
+                <li class="mt-3">
+                  <span><i class="uil uil-check"></i></span><span> User Experience: Focuses on providing an intuitive and immersive user experience. </span>
+                </li>
+              </ul>
+            </div>
+            <!--/.row -->
+          </div>
+          <!--/column -->
+        </div>
+        <div id="Oculus" class="row gx-lg-8 gx-xl-12 py-2 gy-10 align-items-center">
+          <div class="col-lg-6 position-relative">
+            <div class="shape bg-dot primary rellax w-16 h-20" data-rellax-speed="1" style="top: 3rem; left: 5.5rem"></div>
+            <div class="overlap-grid overlap-grid-2">
+              <div class="item">
+                <figure class="rounded shadow">
+                  <img src="./assets/img/technology/Oculus/Oculus1.jpg" srcset="./assets/img/technology/Oculus/Oculus1.jpg" alt="" />
+                </figure>
+              </div>
+              <div class="item">
+                <figure class="rounded shadow">
+                  <img src="./assets/img/technology/Oculus/Oculus.jpg" srcset="./assets/img/technology/Oculus/Oculus.jpg" alt="" />
+                </figure>
+              </div>
+            </div>
+          </div>
+          <!--/column -->
+          <div class="col-lg-6 py-4 order-lg-2">
+            <h2 class="display-4">Oculus</h2>
+            <!-- <div class="row gy-3 gx-xl-8"> -->
+            <div class="col-xl-12 mb-3">
+              <p class="mb-3 fs-19">Virtual Reality Hardware and Software</p>
+              <ul class="icon-list bullet-bg bullet-soft-primary mb-0">
+                <li>
+                  <span><i class="uil uil-check"></i></span><span> VR Headsets: Produces popular VR headsets like Oculus Rift and Oculus Quest. </span>
+                </li>
+                <li class="mt-3">
+                  <span><i class="uil uil-check"></i></span><span> Immersive Experiences: Offers high-quality, immersive VR experiences for gaming and other applications. </span>
+                </li>
+                <li class="mt-3">
+                  <span><i class="uil uil-check"></i></span><span> Controllers and Accessories: Provides controllers and other accessories to enhance VR interactions. </span>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <!--/column -->
+        </div>
+        <div class="col-xl-12 py-5">
+          <h2 class="display-4">Join the Revolution</h2>
+          <p> At Metavian, we are committed to pushing the boundaries of what is possible with VR and Spatial Computing. Our innovative solutions are designed to create immersive, interactive, and intuitive experiences that transform the way we interact with the digital and physical worlds. </p>
+          <p> Explore our technologies, discover new possibilities, and join us on this exciting journey into the future of immersive techno </p>
+        </div>
+      </div>
+    </section>
+  </div>
+  <!-- /.content-wrapper -->
+  <footer class="hero_footer">
+    <div class="container">
+      <div class="row gy-1 gy-lg-0 py-9 py-md-8">
+        <div class="col-md-4 col-lg-3">
+          <div class="widget text-center text-sm-start">
+            <img style="transform: scaleX(-1)" class="footer_logo" src="./assets/img/service2/Head_skeleton.svg" srcset="./assets/img/service2/Head_skeleton.svg 2x" alt="metavian logo" />
+            <div style="width: 2rem;"></div>
+            <img style="width: 8rem;" class="py-3" src="./assets/img/service2/footer_text_img.png" srcset="./assets/img/service2/footer_text_img.png 2x" alt="footer text image" />
+            <!-- <p class="mb-1 text-black fw-bold text-uppercase">
+ 
+        Step into
+        <br />
+        the future
+        <br />
+        with us!
+      </p> -->
+            <nav style="right: 10px" class="nav d-flex justify-content-sm-start justify-content-center social  position-relative">
+              <a target="_blank" href="https://x.com/i/flow/login?redirect_after_login=%2FWeMetanerds"><i class="uil uil-x-twitter"></i></a>
+              <a target="_blank" href="https://www.facebook.com/metaviantech"><i class="uil uil-facebook-f"></i></a>
+              <a target="_blank" href="https://www.linkedin.com/company/metavian-technologies/"><i class="uil uil-linkedin"></i></a>
+              <a target="_blank" href="https://www.instagram.com/metaviantech/"><i class="uil uil-instagram"></i></a>
+              <a target="_blank" href="https://www.youtube.com/@metaviantechnologies"><i class="uil uil-youtube"></i></a>
+            </nav>
+            <!-- /.social -->
+          </div>
+          <!-- /.widget -->
+        </div>
+        <!-- /column -->
+        <div class="col-md-4 col-lg-3 py-3 py-md-0">
+          <div class="widget text-center text-sm-start">
+            <h4 class="footer_widget widget-title "> Reach Us </h4>
+            <address class="pe-xl-8 pe-xxl-10 text-black fw-bold"> Metavian Technologies Pvt Ltd, <br class="d-block d-md-none" /> C205, Neelkanth Business Park,<br class="d-block d-md-none" />Vidyavihar (W), Mumbai - 400087 </address>
+            <a class="text-black fw-bold" href="mailto:#"><i style="font-size: 24px; margin-right: 4px" class="uil uil-fast-mail footer_icons"></i><span class="text-black">we@metavian.tech</span></a>
+            <br class="" />
+            <a style="position: relative; bottom: 15px" class="text-black fw-bold">
+              <i class="uil uil-phone footer_icons"></i> (+91) 98208 10222 </a>
+          </div>
+          <!-- /.widget -->
+        </div>
+        <!-- /column -->
+        <div class="col-md-4 col-lg-3">
+          <div class="widget text-center text-sm-start">
+            <h4 class="widget-title read_more pointer"> Learn More <i class="uil uil-angle-down fw-bolder d-block d-sm-none"></i>
+            </h4>
+            <ul class="list-unstyled mb-0 hideContnt read_more_content">
+              <a class="d-bock text-black fw-bold fs-md" href="about-us.html">About Us</a>
+              <a class="d-block text-black fw-bold fs-md" target="_blank" href="https://forms.gle/722KyWjghTCBMWks6">Contact Us</a>
+              <a class="d-block text-black fw-bold fs-md" href="about-us.html#our_story">Our Story</a>
+              <a class="d-block text-black fw-bold fs-md" href="career.html">Careers</a>
+              <a class="d-block text-black fw-bold fs-md" href="404.html">Terms of Use</a>
+              <a class="d-block text-black fw-bold fs-md" href="404.html">Privacy Policy</a>
+            </ul>
+            <!-- <ul
+        class="list-unstyled text-reset mb-0 d-block d-md-none"
+      >
+        <li class="nav-item dropdown pointer">
+          <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown"
+            >Learn More</a
+          >
+          <ul class="dropdown-menu">
+            <li class="nav-item">
+              <a class="dropdown-item" href="index.html#MetaRealty"
+                >MetaRealty</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="dropdown-item" href="index.html#gmc_car"
+                >3D Car Configurator</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="dropdown-item" href="index.html#Virtual_Fashion"
+                >Fashion-IX</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="dropdown-item" href="index.html#Virtual_Mart"
+                >Virtual Mart</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="dropdown-item" href="index.html#InteractiveVR"
+                >Virtual Experience Center</a
+              >
+            </li>
+
+            <li class="nav-item">
+              <a class="dropdown-item" href="index.html#ArCampaignPro"
+                >AR Campaign Pro</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="dropdown-item" href="index.html#VirtualMuseum"
+                >Virtual Museum</a
+              >
+            </li>
+          </ul>
+        </li>
+      </ul> -->
+          </div>
+          <!-- /.widget -->
+        </div>
+        <!-- /column -->
+        <div class="col-md-12 col-lg-3 pt-0 pt-sm-2 pt-md-0">
+          <div class="widget">
+            <h4 class="widget-title "> Our Newsletter </h4>
+            <p class="mb-5 text-black fw-bold d-none d-md-block"> Subscribe to our newsletter to get our news and deals delivered to you. </p>
+            <div class="newsletter-wrapper">
+              <!-- Begin Mailchimp Signup Form -->
+              <div id="mc_embed_signup2">
+                <form id="mc-embedded-subscribe-form2" name="mc-embedded-subscribe-form" class="validate " target="_blank" novalidate>
+                  <div id="mc_embed_signup_scroll2">
+                    <div class="mc-field-group input-group form-floating">
+                      <input type="email" value="" name="EMAIL" class="required email form-control" placeholder="Email Address" id="mce-EMAIL2" />
+                      <label for="mce-EMAIL2">Email Address</label>
+                      <input type="submit" value="Join" name="subscribe" id="mc-embedded-subscribe2" class="btn " style="color: #fff; background-color: #999" />
+                    </div>
+                    <div id="mce-responses2" class="clear">
+                      <div class="response" id="mce-error-response2" style="display: none"></div>
+                      <div class="response" id="mce-success-response2" style="display: none"></div>
+                    </div>
+                    <!-- real people should not fill this in and expect good things - do not remove this or risk form bot signups-->
+                    <div style="position: absolute; left: -5000px" aria-hidden="true">
+                      <input type="text" name="b_ddc180777a163e0f9f66ee014_4b1bcfa0bc" tabindex="-1" value="" />
+                    </div>
+                    <div class="clear"></div>
+                  </div>
+                </form>
+              </div>
+              <!--End mc_embed_signup-->
+            </div>
+            <!-- /.newsletter-wrapper -->
+          </div>
+          <!-- /.widget -->
+        </div>
+        <!-- /column -->
+        <script>
+          const readMore = document.querySelector(".read_more");
+          const readMoreContent = document.querySelector(".read_more_content");
+          readMore.addEventListener("click", () => {
+            console.log("clicked");
+            readMoreContent.classList.toggle("hideContnt");
+          });
+        </script>
+      </div>
+      <!--/.row -->
+    </div>
+    <div class="sub_footer list-unstyled px-5 py-1 w-100">
+      <!-- <div class="d-flex flex-row">
+    <li class="sub_footer_items px-2 fs-13 fw-light text-gray">
+      Privacy Policy
+    </li>
+    <li
+      class="mx-1 fs-13 fw-light pointer-event sub_footer_items px-2 text-gray"
+    >
+      Terms of Use
+    </li>
+  </div> -->
+      <p class="mb-0 fs-13 mt-md-0 text-black txt-black text-center fw-light text-gray"> © 2025 Metavian Technologies Pvt Ltd,<br class="d-block d-sm-none" /> All rights reserved </p>
+    </div>
+    <!-- /.container -->
+  </footer>
+  <div class="progress-wrap">
+    <svg class="progress-circle svg-content" width="100%" height="100%" viewBox="-1 -1 102 102">
+      <path fill="#540c6e" d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98" />
+    </svg>
+  </div>
+  <script src="./assets/js/plugins.js"></script>
+  <script src="./assets/js/theme.js"></script>
+</body>
+
+</html>

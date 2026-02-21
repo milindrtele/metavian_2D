@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login with Facebook and Google</title>
+  <style>
+    .auth-button {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      max-width: 300px;
+      padding: 10px 15px;
+      margin: 10px;
+      text-align: center;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    .google-btn {
+      background-color: #db4437;
+    }
+
+    .facebook-btn {
+      background-color: #3b5998;
+    }
+
+    .auth-button img {
+      width: 20px;
+      height: 20px;
+      margin-right: 10px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="auth-container">
+    <!-- Facebook Auth Button -->
+    <button class="auth-button facebook-btn" onclick="window.location.href='http:/\/localhost:3000/social/facebook/auth'">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg" alt="Facebook Logo" /> Continue with Facebook </button>
+    <!-- Google Auth Button -->
+    <button class="auth-button google-btn" onclick="window.location.href='http:/\/localhost:3000/social/google/auth'">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/4/4a/Logo_2013_Google.png" alt="Google Logo" /> Continue with Google </button>
+  </div>
+</body>
+
+</html>

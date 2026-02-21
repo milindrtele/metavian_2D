@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Metavian Technologies - AR, VR & Spatial Computing Partner. We specialize in creating immersive experiences that blend the physical and digital worlds. Our expertise in augmented reality (AR), virtual reality (VR), and spatial computing allows us to deliver innovative solutions for various industries, including education, healthcare, and retail. With a focus on cutting-edge technology and user-centric design, we help businesses harness the power of AR and VR to engage their audiences and drive growth." />
+  <meta name="keywords" content="bootstrap 5, business, corporate, creative, gulp, marketing, minimal, modern, multipurpose, one page, responsive, saas, sass, seo, startup, html5 template, site template" />
+  <meta name="author" content="elemis" />
+  <title>Metavian Technologies - AR, VR & Spatial Computing Partner.</title>
+  <link rel="shortcut icon" href="./assets/img/metavian-Logo_favicon.png" />
+  <link rel="stylesheet" href="./assets/css/plugins.css" />
+  <link rel="stylesheet" href="./assets/css/style.css" />
+  <!-- Add icon library -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+  <!-- AOS animations -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <!-- jquery -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <!-- jquery scrollify -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/scrollify/1.0.21/jquery.scrollify.min.js" integrity="sha512-UyX8JsMsNRW1cYl8BoxpcamonpwU2y7mSTsN0Z52plp7oKo1u92Xqfpv6lOlTyH3yiMXK+gU1jw0DVCsPTfKew==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollToPlugin.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/TextPlugin.min.js"></script>
+  <!-- swiper stylesheet -->
+  <!-- <link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+/> -->
+  <!-- swiper script -->
+  <!-- <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script> -->
+  <link rel="stylesheet" href="./assets/css/colors/grape.css" />
+</head>
+
+<body class="bg-soft-primary">
+  <div class="content-wrapper">
+    <section class="popover_form d-flex align-items-center h-100 w-100 bg-white justify-content-center position-fixed top-0">
+      <div class="col-lg-6 col-md-10 col-11 col-sm-11 p-10 zindex-10 position-relative">
+        <form>
+          <div class="form-row d-flex justify-content-between flex-wrap">
+            <div class="form-group col-md-6 col-lg-5 py-1">
+              <label for="inputEmail4">First Name</label>
+              <input type="text" class="form-control" id="inputEmail4" placeholder="first name" />
+            </div>
+            <div class="form-group col-md-6 col-lg-5 py-1">
+              <label for="inputPassword4">Last Name</label>
+              <input type="text" class="form-control" id="inputPassword4" placeholder="last name" />
+            </div>
+          </div>
+          <div class="form-group py-1">
+            <label for="inputAddress">Business Email Id</label>
+            <input type="email" class="form-control" id="inputAddress" placeholder="johndoe@gmail.com" />
+          </div>
+          <div class="form-group py-1">
+            <label for="inputAddress">Address</label>
+            <input type="text" class="form-control" id="inputAddress" placeholder="1234 Main St" />
+          </div>
+          <div class="form-group py-1">
+            <label for="inputAddress2">Address 2</label>
+            <input type="text" class="form-control" id="inputAddress2" placeholder="Apartment, studio, or floor" />
+          </div>
+          <!-- <div class="dropdown">
+              <button
+                class="btn btn-secondary dropdown-toggle"
+                type="button"
+                id="dropdownMenuButton"
+                data-toggle="dropdown"
+                aria-haspopup="true"
+                aria-expanded="false"
+              >
+                Dropdown button
+              </button>
+              <div class="dropdown-menu" aria-labelledby="dropdownMenuButton">
+                <a class="dropdown-item" href="#">Action</a>
+                <a class="dropdown-item" href="#">Another action</a>
+                <a class="dropdown-item" href="#">Something else here</a>
+              </div>
+            </div> -->
+          <div class="form-row py-1">
+            <div class="form-group col-md-6">
+              <label for="inputCity">City</label>
+              <input type="text" class="form-control" id="inputCity" />
+            </div>
+            <div class="form-group col-md-4">
+              <label for="inputState">State</label>
+              <select id="inputState" class="form-control">
+                <option selected>Choose...</option>
+                <option>...</option>
+              </select>
+            </div>
+            <div class="form-group col-md-2">
+              <label for="inputZip">Zip</label>
+              <input type="text" class="form-control" id="inputZip" />
+            </div>
+          </div>
+          <div class="form-group py-1">
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" id="gridCheck" />
+              <label class="form-check-label" for="gridCheck"> Check me out </label>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary py-1">Submit</button>
+        </form>
+        <span onclick="backToPrevious()" class="position-absolute form_icon fw-bolder fs-24 px-4 pointer">X</span>
+      </div>
+    </section>
+  </div>
+</body>
+<script>
+  function backToPrevious() {
+    window.history.back();
+  }
+</script>
+
+</html>

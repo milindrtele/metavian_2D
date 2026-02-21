@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    @@include('_head.html')
+  </head>
+  <body>
+    <div class="content-wrapper">
+      @@include('_header-matavian.html')
+
+      <!-- /header -->
+      <section
+        class="wrapper image-wrapper bg-image bg-overlay text-white"
+        data-image-src="@@webRoot/assets/img/blogs/blog_bg.jpg"
+      >
+        <div class="container pt-18 pb-15 pt-md-20 pb-md-19 text-center">
+          <div class="row">
+            <div class="col-md-10 col-xl-8 mx-auto">
+              <div class="post-header">
+                <div class="post-category text-line text-white">
+                  <a class="text-reset" rel="category">Teamwork</a>
+                </div>
+                <!-- /.post-category -->
+                <h1 id="top-title" class="display-1 mb-4 text-white">
+                  Commodo Dolor Bibendum Parturient Cursus Mollis
+                </h1>
+                <ul class="post-meta text-white">
+                  <li class="post-date">
+                    <i id="top-pubdate" class="uil uil-calendar-alt"></i
+                    ><span id="blog-createdAt" class="text-white"
+                      >5 Jul 2022</span
+                    >
+                  </li>
+                  <li class="post-author">
+                    <i class="uil uil-user"></i
+                    ><a id="top-author" class="text-reset"
+                      ><span class="text-white">By Sandbox</span></a
+                    >
+                  </li>
+                  <li class="post-comments">
+                    <i class="uil uil-comment"></i
+                    ><a class="text-reset"
+                      >3<span class="text-white"> Comments</span></a
+                    >
+                  </li>
+                  <li class="post-likes">
+                    <i class="uil uil-heart-alt"></i
+                    ><a class="text-reset"
+                      >3<span class="text-white"> Likes</span></a
+                    >
+                  </li>
+                </ul>
+                <!-- /.post-meta -->
+              </div>
+              <!-- /.post-header -->
+            </div>
+            <!-- /column -->
+          </div>
+          <!-- /.row -->
+        </div>
+        <!-- /.container -->
+      </section>
+      <!-- /section -->
+      <section class="wrapper bg-light">
+        <div class="container py-14 py-md-16">
+          <div class="row gx-lg-8 gx-xl-12">
+            <div class="col-lg-8">
+              <div class="blog single">
+                <div class="card">
+                  <figure class="card-img-top">
+                    <img id="blog-image" alt="" />
+                  </figure>
+                  <div class="card-body">
+                    <div class="classic-view">
+                      <article class="post">
+                        <div class="post-content mb-5">
+                          <h2 id="blog-title" class="h1 mb-4"></h2>
+
+                          <div id="images_container"></div>
+
+                          <!-- /.row -->
+                          <div id="blog-content"></div>
+
+                          <blockquote class="fs-lg my-8">
+                            <p id="quote-block"></p>
+                          </blockquote>
+                        </div>
+                        <!-- /.post-content -->
+                        <div
+                          class="post-footer d-md-flex flex-md-row justify-content-md-between align-items-center mt-8"
+                        >
+                          <div>
+                            <ul
+                              id="tag-list"
+                              class="list-unstyled tag-list mb-0"
+                            ></ul>
+                          </div>
+                          <div class="mb-0 mb-md-2">
+                            <div class="dropdown share-dropdown btn-group">
+                              <button
+                                class="btn btn-sm btn-red rounded-pill btn-icon btn-icon-start dropdown-toggle mb-0 me-0"
+                                data-bs-toggle="dropdown"
+                                aria-haspopup="true"
+                                aria-expanded="false"
+                              >
+                                <i class="uil uil-share-alt"></i> Share
+                              </button>
+                              <div class="dropdown-menu">
+                                <a
+                                  id="twitter-share"
+                                  class="dropdown-item"
+                                  target="_blank"
+                                  ><i class="uil uil-x-twitter"></i>Twitter</a
+                                >
+                                <a
+                                  id="facebook-share"
+                                  class="dropdown-item"
+                                  target="_blank"
+                                  ><i class="uil uil-facebook-f"></i>Facebook</a
+                                >
+                                <a
+                                  id="linkedin-share"
+                                  class="dropdown-item"
+                                  target="_blank"
+                                  ><i class="uil uil-linkedin"></i>Linkedin</a
+                                >
+                                <a
+                                  id="whatsapp-share"
+                                  class="dropdown-item"
+                                  target="_blank"
+                                  ><i class="uil uil-whatsapp"></i>Whatsapp</a
+                                >
+                              </div>
+                              <!--/.dropdown-menu -->
+                            </div>
+                            <!--/.share-dropdown -->
+                          </div>
+                        </div>
+                        <!-- /.post-footer -->
+                      </article>
+                      <!-- /.post -->
+                    </div>
+                    <!-- /.classic-view -->
+                    <hr />
+                    <div class="author-info d-md-flex align-items-center mb-3">
+                      <div class="d-flex align-items-center">
+                        <figure class="user-avatar">
+                          <img
+                            id="author-img"
+                            class="rounded-circle"
+                            alt=""
+                            src="@@webRoot/assets/img/avatars/avatar_pch.jpg"
+                          />
+                        </figure>
+                        <div>
+                          <h6>
+                            <a id="author-name" class="link-dark"
+                              >Nikolas Brooten</a
+                            >
+                          </h6>
+                          <span
+                            id="author-designation"
+                            class="post-meta fs-15"
+                          ></span>
+                        </div>
+                      </div>
+                      <div class="mt-3 mt-md-0 ms-auto">
+                        <a
+                          href="blog.html"
+                          class="btn btn-sm btn-soft-ash rounded-pill btn-icon btn-icon-start mb-0"
+                          ><i class="uil uil-file-alt"></i> All Posts</a
+                        >
+                      </div>
+                    </div>
+                    <!-- /.author-info -->
+                    <p id="author_description"></p>
+                    <nav class="nav social">
+                      <a
+                        target="_blank"
+                        href="https://x.com/i/flow/login?redirect_after_login=%2FWeMetanerds"
+                        ><i class="uil uil-x-twitter"></i
+                      ></a>
+                      <a
+                        target="_blank"
+                        href="https://www.facebook.com/metaviantech"
+                        ><i class="uil uil-facebook-f"></i
+                      ></a>
+                      <a
+                        target="_blank"
+                        href="https://www.linkedin.com/company/metavian-technologies/"
+                        ><i class="uil uil-linkedin"></i
+                      ></a>
+                      <a
+                        target="_blank"
+                        href="https://www.instagram.com/metaviantech/"
+                        ><i class="uil uil-instagram"></i
+                      ></a>
+                      <a
+                        target="_blank"
+                        href="https://www.youtube.com/@metaviantechnologies"
+                        ><i class="uil uil-youtube"></i
+                      ></a>
+                    </nav>
+                    <!-- /.social -->
+                    <hr />
+                    <!-- <h3 class="mb-6">You Might Also Like</h3>
+                    <div id="swiper-container"></div> -->
+
+                    <h3 class="mb-3">Would you like to share your thoughts?</h3>
+                    <p class="mb-7">
+                      Your email address will not be published. Required fields
+                      are marked *
+                    </p>
+                    <form class="comment-form">
+                      <div class="form-floating mb-4">
+                        <input
+                          type="text"
+                          class="form-control"
+                          placeholder="Name*"
+                          id="c-name"
+                        />
+                        <label for="c-name">Name *</label>
+                      </div>
+                      <div class="form-floating mb-4">
+                        <input
+                          type="email"
+                          class="form-control"
+                          placeholder="Email*"
+                          id="c-email"
+                        />
+                        <label for="c-email">Email*</label>
+                      </div>
+                      <div class="form-floating mb-4">
+                        <input
+                          type="text"
+                          class="form-control"
+                          placeholder="Website"
+                          id="c-web"
+                        />
+                        <label for="c-web">Website</label>
+                      </div>
+                      <div class="form-floating mb-4">
+                        <textarea
+                          name="textarea"
+                          class="form-control"
+                          placeholder="Comment"
+                          style="height: 150px"
+                        ></textarea>
+                        <label>Comment *</label>
+                      </div>
+                      <a href="" class="btn btn-primary rounded-pill mb-0">
+                        Submit
+                      </a>
+                    </form>
+                    <!-- /.comment-form -->
+                  </div>
+                  <!-- /.card-body -->
+                </div>
+                <!-- /.card -->
+              </div>
+              <!-- /.blog -->
+            </div>
+            <!-- /column -->
+            <aside class="col-lg-4 sidebar mt-11 mt-lg-6">
+              @@include('_sidebar-widgets.html')
+            </aside>
+            <!-- /column .sidebar -->
+          </div>
+          <!-- /.row -->
+        </div>
+        <!-- /.container -->
+      </section>
+      <!-- /section -->
+    </div>
+    <!-- /.content-wrapper -->
+    <footer class="hero_footer">
+      <div class="container">@@include('_footer-widgets.html')</div>
+      @@include('_subfooter.html')
+      <!-- /.container -->
+    </footer>
+    @@include('_page-progress.html') @@include('_scripts.html')
+
+    <script>
+      const data = {
+        website: {
+          blogSection: {
+            posts: [
+              {
+                id: "MTB_240601",
+                title:
+                  "Breaks New Ground with Cutting-Edge AR Marketing for South India Film Industry",
+                blog_image: "@@webRoot/assets/img/blogs/ARC_Pro_Blog.jpg",
+                author_image: "author_image_ashwini_k.jpg",
+                author_name: "Abhirup Chandra",
+                Author_position: "Developer",
+                published_date: "June 4, 2024",
+                read_time: "4 min read",
+                author_description:
+                  "Abhirup Chandra is a highly skilled software developer known for his technical expertise and innovative problem-solving. He consistently delivers high-quality code and excels in system architecture and application design. Abhirup’s ability to integrate emerging technologies and his strong teamwork make him a valuable asset to his organization, driving successful project outcomes and advancing technological capabilities.",
+                images: [
+                  "@@webRoot/assets/img/blogs/ARC_Pro/ARC_Pro_Blog_01.jpg",
+                  "@@webRoot/assets/img/blogs/ARC_Pro/ARC_Pro_Blog_02.jpg",
+                  "@@webRoot/assets/img/blogs/ARC_Pro/ARC_Pro_Blog_03.jpg",
+                  "@@webRoot/assets/img/blogs/ARC_Pro/ARC_Pro_Blog_04.jpg",
+                ],
+                content:
+                  "The forthcoming mystery crime thriller 'Golam,' a Malayalam movie, has unveiled a groundbreaking interactive Augmented Reality (AR) experience, setting a new precedent in film marketing. This cutting-edge AR initiative is the first of its kind in the South Indian film industry, offering an immersive and interactive experience.%% The AR feature provides a 360-degree immersive experience, enabling viewers to deeply engage with the film’s captivating plot. Users can easily access this experience via a link or by scanning a QR code with their smartphones or tablets, available on both Android and iOS platforms.%% Developed by Mumbai-based Metavian Technologies Pvt Ltd., the AR experience was brought to life by Team Metavian, led by company CEO Mr. Anupam Saikia, Senior Techno-creative Associate Narayan Nair, and Manoj Menon, along with their team. This AR initiative represents a significant milestone not only for 'Golam' but for the entire film industry. The development involved advanced software for image and video editing, 3D modeling, animation, and more, creating a truly immersive experience. The team utilized AI to create realistic renditions, ensuring a seamless and engaging experience. This pioneering effort sets a new standard in movie marketing and communications, offering an unparalleled interactive experience that captivates audiences.%% The innovative AR teaser showcases this groundbreaking technology, providing audiences with a preview of the film’s intriguing storyline and enhancing their engagement through immersive, interactive elements.%% 'Golam' is produced by Anne & Sajeev for Fragrant Nature Film Creations, directed by debutant Samjad, and written by Praveen Viswanath and Samjad. Uday Ramachandran serves as the executive producer, with Vijay as the cinematographer and Aby Salvin Thomas composing the music and background score. Lyrics are written by Vinayak Sasikumar. Mahesh Bhuvanend is the editor, with sound design by Vishnu Govind and sound mixing by Vishnu Sujathan. Pratheesh Krishna is the chief associate director, and Nimesh Tanur is the art director.%% Marketing and communication are handled by Dr. Sangeetha Janachandran (Stories Social). 'Golam' is distributed by Fragrant Nature Film Creations through Sree Priya Combines and will be in theatres from June 7, 2024. For the Golam AR Experience, visit: https://golamar.in.",
+                tags: ["AR", "Technologies", "Innovation", "Film Industry"],
+                category: "AR Marketing",
+                quote:
+                  '"The fusion of AR technology and film marketing is revolutionizing how South Indian cinema connects with its audience, creating more engaging and dynamic campaigns."',
+                summary:
+                  "The Malayalam movie 'Golam' introduces a groundbreaking AR experience, setting a new precedent in South Indian film marketing with immersive and interactive technology.",
+              },
+            ],
+          },
+        },
+      };
+
+      function getParameterByName(name) {
+        const url = new URL(window.location.href);
+        return url.searchParams.get(name);
+      }
+
+      async function fetchBlogDetails() {
+        const blogId = getParameterByName("id");
+
+        fetch(`https://backend.metavian.tech/blog/${blogId}`, {
+          method: "GET",
+          headers: {
+            "Content-Type": "application/json",
+          },
+        })
+          .then((response) => response.json())
+          .then((data) => {
+            const blog = data;
+            blog.tags.pop();
+            if (blog) {
+              document.getElementById("blog-title").textContent = blog.title;
+              document.getElementById("blog-content").innerHTML = blog.content;
+              document.getElementById("blog-createdAt").innerHTML =
+                blog.date.split("T")[0];
+              let tags = document.getElementById("tag-list");
+              if (tags) {
+                blog.tags.forEach((tag) => {
+                  const listItem = document.createElement("li");
+                  const link = document.createElement("a");
+                  link.href = "#";
+                  link.classList.add(
+                    "btn",
+                    "btn-soft-ash",
+                    "btn-sm",
+                    "rounded-pill",
+                    "mb-0"
+                  );
+                  link.textContent = `${tag}`;
+
+                  listItem.appendChild(link);
+                  tags.appendChild(listItem);
+                });
+              } else {
+                console.error("Element with id 'tag-list' not found.");
+              }
+
+              document.getElementById("author-name").textContent =
+                blog.authorId.firstname;
+              document.getElementById("top-title").textContent = blog.title;
+              document.getElementById("top-author").textContent =
+                blog.authorId.firstname;
+              document.getElementById("top-pubdate").textContent = "";
+              document.getElementById("quote-block").textContent = blog.quote;
+              document.getElementById("author_description").textContent =
+                blog.author_description;
+              document.getElementById("author-designation").textContent =
+                blog.authorId.designation || "Entrepreneur";
+
+              let imageElm = document.getElementById("blog-image");
+              imageElm.src = blog.media[0].url;
+              imageElm.alt = blog.media[0].publicId;
+            } else {
+              document.getElementById("blog-title").textContent =
+                "Blog not found";
+              document.getElementById("blog-content").textContent = "";
+              document.getElementById("blog-image").textContent =
+                blog.media[0].url;
+            }
+
+            // populatepopularsection();
+            const imagesContainer = document.getElementById("images_container");
+            const sub = document.createElement("div");
+            sub.classList.add("row", "g-6", "mt-3", "mb-10");
+            blog.media.forEach((img, i) => {
+              const imgDiv = document.createElement("div");
+              imgDiv.classList.add("col-md-6");
+              imgDiv.innerHTML = `
+            <figure class="hover-scale rounded cursor-dark">
+              <a
+                href="${img.url}"
+                data-glightbox="title: Heading; description: Purus Vulputate Sem Tellus Quam"
+                data-gallery="post"
+              >
+                <img
+                  src="${img.url}"
+                  alt="${img.id}"
+                />
+              </a>
+            </figure>
+          `;
+              sub.appendChild(imgDiv);
+            });
+            imagesContainer.appendChild(sub);
+          })
+          .catch((err) => {
+            console.error(err);
+          });
+
+        const pageUrl = encodeURIComponent(window.location.href);
+        const pageTitle = encodeURIComponent(document.title);
+
+        document
+          .getElementById("facebook-share")
+          .setAttribute(
+            "href",
+            `https://www.facebook.com/sharer/sharer.php?u=${pageUrl}`
+          );
+
+        document
+          .getElementById("twitter-share")
+          .setAttribute(
+            "href",
+            `https://twitter.com/intent/tweet?url=${pageUrl}&text=${pageTitle}`
+          );
+
+        document
+          .getElementById("linkedin-share")
+          .setAttribute(
+            "href",
+            `https://www.linkedin.com/shareArticle?mini=true&url=${pageUrl}&title=${pageTitle}`
+          );
+
+        document
+          .getElementById("whatsapp-share")
+          .setAttribute(
+            "href",
+            `https://api.whatsapp.com/send?text=${pageTitle}%20${pageUrl}`
+          );
+      }
+
+      document.addEventListener("DOMContentLoaded", fetchBlogDetails);
+    </script>
+  </body>
+</html>

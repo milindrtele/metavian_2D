@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    @@include('_head.html')
+  </head>
+  <body>
+    <div class="content-wrapper">
+      <!-- header -->
+      @@include('_header-matavian.html')
+      <!-- /header -->
+
+      <section class="wrapper bg-soft-primary pt-18 pb-10">
+        <div class="container">
+          <div class="d-flex flex-column flex-md-row py-7">
+            <div class="download_sidebar">
+              <h1>Downloads</h1>
+              <ul class="pointer"></ul>
+            </div>
+            <div class="download_assets px-2 px-lg-15 flex-grow-1 py-4">
+              <h5>Brand Materials</h5>
+              <div
+                class="asset_items w-100 d-flex align-items-center justify-content-center align-items-center bg-soft-gray rounded-2"
+              >
+                <div class="card pointer w-100 p-5 m-0 m-md-10 shadow-lg">
+                  <div class="list_item">
+                    <ul class="list-unstyled"></ul>
+                  </div>
+                  <div class="text-center">
+                    <a
+                      id="downloadAllBtn"
+                      class="fs-15 px-3 py-1 btn btn-success text-white w-20"
+                      >Download All <i class="uil uil-arrow-down"></i
+                    ></a>
+                  </div>
+                </div>
+              </div>
+
+              <nav class="d-flex py-6" aria-label="pagination">
+                <ul class="pagination">
+                  <li class="page-item disabled">
+                    <a class="page-link" href="#" aria-label="Previous">
+                      <span aria-hidden="true"
+                        ><i class="uil uil-arrow-left"></i
+                      ></span>
+                    </a>
+                  </li>
+                  <li class="page-item active">
+                    <a class="page-link" href="#">1</a>
+                  </li>
+                  <li class="page-item"><a class="page-link" href="#">2</a></li>
+                  <li class="page-item"><a class="page-link" href="#">3</a></li>
+                  <li class="page-item">
+                    <a class="page-link" href="#" aria-label="Next">
+                      <span aria-hidden="true"
+                        ><i class="uil uil-arrow-right"></i
+                      ></span>
+                    </a>
+                  </li>
+                </ul>
+                <!-- /.pagination -->
+              </nav>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+    <!-- /.content-wrapper -->
+    <footer class="hero_footer">
+      <div class="container">@@include('_footer-widgets.html')</div>
+      @@include('_subfooter.html')
+      <!-- /.container -->
+    </footer>
+    @@include('_page-progress.html') @@include('_scripts.html')
+
+    <script>
+      const sections = {
+        brandMaterials: [
+          {
+            name: "logo",
+            status: "yellowgreen",
+            downloadLink: "./assets/img/downloads/Logos-Press-Kit/head.png",
+            icon: "./assets/img/downloads/icons/photo.png",
+            size: "500KB",
+          },
+          {
+            name: "Logo Color",
+            status: "yellowgreen",
+            downloadLink:
+              "./assets/img/downloads/Logos-Press-Kit/Logo-color.png",
+            icon: "./assets/img/downloads/icons/photo.png",
+            size: "82KB",
+          },
+          {
+            name: "Logo Purple",
+            status: "yellowgreen",
+            downloadLink:
+              "./assets/img/downloads/Logos-Press-Kit/Logo-purple.png",
+            icon: "./assets/img/downloads/icons/photo.png",
+            size: "22KB",
+          },
+          {
+            name: "Metavian Tech Logo",
+            status: "yellowgreen",
+            downloadLink:
+              "./assets/img/downloads/Logos-Press-Kit/Metavian Tech Logo.png",
+            icon: "./assets/img/downloads/icons/photo.png",
+            size: "144KB",
+          },
+          {
+            name: "Metavian Tech Logo-1",
+            status: "yellowgreen",
+            downloadLink:
+              "./assets/img/downloads/Logos-Press-Kit/Metavian Tech Logo-1.png",
+            icon: "./assets/img/downloads/icons/photo.png",
+            size: "86KB",
+          },
+          {
+            name: "Metavian logo black",
+            status: "yellowgreen",
+            downloadLink:
+              "./assets/img/downloads/Logos-Press-Kit/Metavian_logo_bk.png",
+            icon: "./assets/img/downloads/icons/photo.png",
+            size: "36KB",
+          },
+          {
+            name: "Metavian LOGO Color with Typography",
+            status: "yellowgreen",
+            downloadLink:
+              "./assets/img/downloads/Logos-Press-Kit/Metavian_LOGO_Color.png",
+            icon: "./assets/img/downloads/icons/photo.png",
+            size: "145KB",
+          },
+          {
+            name: "Metavian Logo yellowgreen",
+            status: "yellowgreen",
+            downloadLink:
+              "./assets/img/downloads/Logos-Press-Kit/Metavian-Logo.png",
+            icon: "./assets/img/downloads/icons/photo.png",
+            size: "161KB",
+          },
+          {
+            name: "Metavian Logo white",
+            status: "yellowgreen",
+            downloadLink:
+              "./assets/img/downloads/Logos-Press-Kit/Metavian-Logo-color.png",
+            icon: "./assets/img/downloads/icons/photo.png",
+            size: "19KB",
+          },
+          {
+            name: "Metavian Typography yellowgreen",
+            status: "yellowgreen",
+            downloadLink:
+              "./assets/img/downloads/Logos-Press-Kit/Metavian-Text.png",
+            icon: "./assets/img/downloads/icons/photo.png",
+            size: "20KB",
+          },
+          {
+            name: "Metavian Typography Color",
+            status: "yellowgreen",
+            downloadLink:
+              "./assets/img/downloads/Logos-Press-Kit/Metavian-Text_1.png",
+            icon: "./assets/img/downloads/icons/photo.png",
+            size: "2KB",
+          },
+          {
+            name: "Metavian Typography White",
+            status: "yellowgreen",
+            downloadLink:
+              "./assets/img/downloads/Logos-Press-Kit/Metavian-Text-white.png",
+            icon: "./assets/img/downloads/icons/photo.png",
+            size: "14KB",
+          },
+          false,
+        ],
+        brochures: [
+          {
+            name: "3D Car Configurator",
+            status: "blue",
+            downloadLink:
+              "./assets/img/downloads/Brochures/3D-Car-Configurator-Brochure.pdf",
+            icon: "./assets/img/downloads/icons/pdf.png",
+            size: "8.30MB",
+          },
+          {
+            name: "ARC Pro Brochure",
+            status: "blue",
+            downloadLink:
+              "./assets/img/downloads/Brochures/ARC-Pro-Brochure.pdf",
+            icon: "./assets/img/downloads/icons/pdf.png",
+            size: "14.1MB",
+          },
+          {
+            name: "Metarealty Brochure",
+            status: "blue",
+            downloadLink:
+              "./assets/img/downloads/Brochures/Metarealty_Brochure.pdf",
+            icon: "./assets/img/downloads/icons/pdf.png",
+            size: "3.25MB",
+          },
+          {
+            name: "Metavian Booklet",
+            status: "blue",
+            downloadLink:
+              "./assets/img/downloads/Brochures/Metavian_Booklet.pdf",
+            icon: "./assets/img/downloads/icons/pdf.png",
+            size: "19.2MB",
+          },
+          {
+            name: "Virtual Fashion_Store_Final",
+            status: "blue",
+            downloadLink:
+              "./assets/img/downloads/Brochures/Virtual_Fashion_Store_Final.pdf",
+            icon: "./assets/img/downloads/icons/pdf.png",
+            size: "3.11MB",
+          },
+          false,
+        ],
+        corporatePresentations: [
+          {
+            name: "Metavian Pitch Jan 2024",
+            status: "green",
+            downloadLink:
+              "./assets/img/downloads/Pitch-Deck/Metavian-Pitch-Jan-2024.pdf",
+            icon: "./assets/img/downloads/icons/pdf.png",
+            size: "8.20MB",
+          },
+          {
+            name: "Metavian 3D VR Car Configurator",
+            status: "green",
+            downloadLink:
+              "./assets/img/downloads/Pitch-Deck/Metavian-Pitch-Deck-3D-VR-Car-Configurator.pdf",
+            icon: "./assets/img/downloads/icons/pdf.png",
+            size: "1.57MB",
+          },
+          {
+            name: "Metavian MetaRealty",
+            status: "green",
+            downloadLink:
+              "./assets/img/downloads/Pitch-Deck/Metavian-Pitch-Deck-MetaRealty.pdf",
+            icon: "./assets/img/downloads/icons/pdf.png",
+            size: "4.29MB",
+          },
+          {
+            name: "Metavian AR Campaign Pro",
+            status: "green",
+            downloadLink:
+              "./assets/img/downloads/Pitch-Deck/Metavian-Pitch-Deck-AR-Campaign-Pro.pdf",
+            icon: "./assets/img/downloads/icons/pdf.png",
+            size: "9.61MB",
+          },
+          false,
+        ],
+        whitepapers: [
+          { name: "market-research.pdf", status: "red", downloadLink: "" },
+          true,
+        ],
+        presentations: [
+          { name: "annual-report.pptx", status: "green", downloadLink: "" },
+          true,
+        ],
+        eBooks: [
+          {
+            name: "guide-to-success.pdf",
+            status: "yellowgreen",
+            downloadLink: "",
+          },
+          true,
+        ],
+        pressKits: [
+          { name: "media-kit.pdf", status: "blue", downloadLink: "" },
+          true,
+        ],
+
+        compliance: [
+          { name: "compliance-report.pdf", status: "green", downloadLink: "" },
+          true,
+        ],
+        certificatesAndAwards: [
+          {
+            name: "award-certificate.pdf",
+            status: "yellowgreen",
+            downloadLink: "",
+          },
+          true,
+        ],
+        videos: [
+          {
+            name: "intro-video.mp4",
+            status: "blue",
+            downloadLink: "",
+          },
+          true,
+        ],
+        technicalSpecifications: [
+          {
+            name: "specs-sheet.pdf",
+            status: "red",
+            downloadLink: "",
+          },
+          true,
+        ],
+        faqDocuments: [
+          { name: "faq.pdf", status: "green", downloadLink: "" },
+          true,
+        ],
+        customerGuidelines: [
+          {
+            name: "customer-guide.pdf",
+            status: "yellowgreen",
+            downloadLink: "",
+          },
+          true,
+        ],
+        returnAndRefundPolicy: [
+          {
+            name: "return-policy.pdf",
+            status: "blue",
+            downloadLink: "",
+          },
+          true,
+        ],
+        userManuals: [
+          {
+            name: "user-manual.pdf",
+            status: "red",
+            downloadLink: "",
+          },
+          true,
+        ],
+        termsAndConditions: [
+          {
+            name: "terms-and-conditions.pdf",
+            status: "green",
+            downloadLink: "",
+          },
+          true,
+        ],
+        privacyPolicy: [
+          {
+            name: "privacy-policy.pdf",
+            status: "yellowgreen",
+            downloadLink: "",
+          },
+          true,
+        ],
+      };
+
+      const downloadSidebar = document.querySelector(".download_sidebar ul");
+      const contentContainer = document.querySelector(
+        ".asset_items .list-unstyled"
+      );
+      const sectionHeading = document.querySelector(".download_assets h5");
+      const prevBtn = document.querySelector(
+        ".pagination .page-item:first-child a"
+      );
+      const nextBtn = document.querySelector(
+        ".pagination .page-item:last-child a"
+      );
+      const pageNumbersContainer = document.querySelector(".pagination");
+
+      let currentPage = 1;
+      const itemsPerPage = 4;
+      let totalPages = 0;
+      let currentItems = [];
+      let currentSectionKey = "brandMaterials";
+
+      const renderSidebar = () => {
+        Object.keys(sections).forEach((key) => {
+          const listItem = document.createElement("li");
+          listItem.textContent = formatSectionTitle(key);
+          let lastI = sections[key].length - 1;
+
+          if (!sections[key][lastI]) {
+            listItem.classList.add("download_item");
+            listItem.addEventListener("click", () => {
+              currentSectionKey = key;
+              displaySection();
+            });
+          } else {
+            listItem.style.color = "#999";
+          }
+
+          downloadSidebar.appendChild(listItem);
+        });
+      };
+
+      const formatSectionTitle = (key) => {
+        return key
+          .replace(/([A-Z])/g, " $1")
+          .replace(/^./, (str) => str.toUpperCase());
+      };
+
+      const displaySection = () => {
+        sectionHeading.textContent = formatSectionTitle(currentSectionKey);
+
+        sections[currentSectionKey].pop();
+        currentItems = sections[currentSectionKey];
+        currentPage = 1;
+        totalPages = Math.ceil(currentItems.length / itemsPerPage);
+        renderItems();
+      };
+
+      const renderItems = () => {
+        contentContainer.innerHTML = "";
+        const startIndex = (currentPage - 1) * itemsPerPage;
+        const endIndex = startIndex + itemsPerPage;
+        const itemsToDisplay = currentItems.slice(startIndex, endIndex);
+
+        for (let i = 0; i < itemsToDisplay.length; i++) {
+          let item = itemsToDisplay[i];
+
+          if (item.name) {
+            const itemElement = document.createElement("li");
+            itemElement.className = "card_item mx-2";
+            itemElement.innerHTML = `
+            <div class="d-flex justify-content-between align-items-center border-bottom border-gray border-1 pt-2">
+              <a target="_blank" href=${item.downloadLink} class="d-flex black align-items-center">
+                <img src="${item.icon}" class="w-7 h-7" />
+                <p class="px-4">${item.name}</p>
+                <p class="px-4 fs-13">(${item.size})</p>
+              </a>
+              <a href="${item.downloadLink}" class="uil uil-file-download fs-25" style="color: ${item.status}" download></a>
+            </div>
+          `;
+            contentContainer.appendChild(itemElement);
+          }
+        }
+
+        updateControls();
+      };
+
+      const updateControls = () => {
+        prevBtn.parentElement.classList.toggle("disabled", currentPage === 1);
+        nextBtn.parentElement.classList.toggle(
+          "disabled",
+          currentPage === totalPages
+        );
+        renderPageNumbers();
+      };
+
+      const renderPageNumbers = () => {
+        pageNumbersContainer.innerHTML = "";
+        for (let i = 1; i <= totalPages; i++) {
+          const pageItem = document.createElement("li");
+          pageItem.className = `page-item ${i === currentPage ? "active" : ""}`;
+          pageItem.innerHTML = `<a class="page-link" href="#">${i}</a>`;
+          pageItem.addEventListener("click", () => {
+            currentPage = i;
+            renderItems();
+          });
+          pageNumbersContainer.appendChild(pageItem);
+        }
+      };
+
+      prevBtn.addEventListener("click", () => {
+        if (currentPage > 1) {
+          currentPage--;
+          renderItems();
+        }
+      });
+
+      nextBtn.addEventListener("click", () => {
+        if (currentPage < totalPages) {
+          currentPage++;
+          renderItems();
+        }
+      });
+
+      // Initial render of sidebar
+      renderSidebar();
+
+      // Display the first section by default
+      if (Object.keys(sections).length > 0) {
+        currentSectionKey = Object.keys(sections)[0];
+        displaySection();
+      }
+
+      function downloadAllFiles(key) {
+        sections[key].forEach((file) => {
+          const link = document.createElement("a");
+          link.href = file.downloadLink;
+          link.download = file.name;
+          document.body.appendChild(link);
+          link.click();
+          document.body.removeChild(link);
+        });
+      }
+
+      // Add this function to a button click event
+      document
+        .getElementById("downloadAllBtn")
+        .addEventListener("click", () => downloadAllFiles(currentSectionKey));
+    </script>
+  </body>
+</html>

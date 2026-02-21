@@ -1,0 +1,1 @@
+document.addEventListener("DOMContentLoaded",e=>{gsap.registerPlugin(TextPlugin);var t=document.querySelector(".whatwedoHeading");gsap.to(t,{text:{value:'STEP INTO <span class="text-grape">THE</span><br /><span class="text-grape">FUTURE</span> WITH US'},duration:1})});

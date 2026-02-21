@@ -1,0 +1,1340 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Metavian Technologies - AR, VR & Spatial Computing Partner. We specialize in creating immersive experiences that blend the physical and digital worlds. Our expertise in augmented reality (AR), virtual reality (VR), and spatial computing allows us to deliver innovative solutions for various industries, including education, healthcare, and retail. With a focus on cutting-edge technology and user-centric design, we help businesses harness the power of AR and VR to engage their audiences and drive growth." />
+  <meta name="keywords" content="bootstrap 5, business, corporate, creative, gulp, marketing, minimal, modern, multipurpose, one page, responsive, saas, sass, seo, startup, html5 template, site template" />
+  <meta name="author" content="elemis" />
+  <title>Metavian Technologies - AR, VR & Spatial Computing Partner.</title>
+  <link rel="shortcut icon" href="./assets/img/metavian-Logo_favicon.png" />
+  <link rel="stylesheet" href="./assets/css/plugins.css" />
+  <link rel="stylesheet" href="./assets/css/style.css" />
+  <!-- Add icon library -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+  <!-- AOS animations -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <!-- jquery -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <!-- jquery scrollify -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/scrollify/1.0.21/jquery.scrollify.min.js" integrity="sha512-UyX8JsMsNRW1cYl8BoxpcamonpwU2y7mSTsN0Z52plp7oKo1u92Xqfpv6lOlTyH3yiMXK+gU1jw0DVCsPTfKew==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollToPlugin.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/TextPlugin.min.js"></script>
+  <!-- swiper stylesheet -->
+  <!-- <link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+/> -->
+  <!-- swiper script -->
+  <!-- <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script> -->
+  <link rel="stylesheet" href="./assets/css/colors/grape.css" />
+  <!-- City -->
+  <link href="https://unpkg.com/@videojs/themes@1/dist/city/index.css" rel="stylesheet" />
+  <!-- fantasy -->
+  <link href="https://unpkg.com/@videojs/themes@1/dist/fantasy/index.css" rel="stylesheet" />
+  <!-- Sea -->
+  <link href="https://unpkg.com/@videojs/themes@1/dist/sea/index.css" rel="stylesheet" />
+  <link href="https://vjs.zencdn.net/8.23.4/video-js.css" rel="stylesheet" />
+</head>
+
+<body class="bg-soft-primary">
+  <div class="content-wrapper">
+    <header class="wrapper position-relative bg-soft-primary">
+      <nav class="navbar navbar_border position-fixed navbar-expand-lg fancy navbar-light caret-none fixed">
+        <div class="position-absolute bottom-0 w-100 h-100 left-0 navbar_opacity" id="navbar_bg"></div>
+        <div class="container">
+          <div class="navbar-collapse-wrapper position-relative d-flex flex-row flex-nowrap w-100 justify-content-between align-items-center">
+            <div class="navbar-brand w-100 zindex-1">
+              <a href="./index.html">
+                <img class="logo z-3" src="./assets/img/268x52_Logo_Green.png" srcset="./assets/img/268x52_Logo_Green.png 2x" alt="Metavian Logo" />
+              </a>
+            </div>
+            <div class="d-flex flex-row align-items-center zindex-1">
+              <div class="navbar-collapse offcanvas offcanvas-nav offcanvas-start">
+                <!-- <div class="offcanvas-header d-lg-none">
+              <a href="./index.html">
+                <img
+                  class="logo"
+                  src="./assets/img/268x52_Logo_white.png"
+                  srcset="./assets/img/268x52_Logo_white.png 2x"
+                  alt=""
+                />
+              </a>
+              <button
+                type="button"
+                class="btn-close btn-close-white"
+                data-bs-dismiss="offcanvas"
+                aria-label="Close"
+              ></button>
+            </div> -->
+                <div class="offcanvas-body ms-lg-auto d-flex flex-column h-100 pt-4 pt-md-0">
+                  <div style="left: 0" class="position-absolute top-0 bg-primary_black w-100 h-100 d-block d-lg-none opacity-50"></div>
+                  <ul class="navbar-nav d-flex">
+                    <li class="nav-item dropdown pointer">
+                      <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown">About Us</a>
+                      <ul class="dropdown-menu">
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="about-us.html#ourstory">Our Story </a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="about-us.html#visionmission">Mission & Vision</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="about-us.html#whymetavian">Why Metavian</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="about-us.html#ourteam">Team</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="about-us.html#spatialcomputing">Spacial Computing</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="about-us.html#ourservices">Our Services</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" target="_blank" href="https://forms.gle/722KyWjghTCBMWks6">Contact Us </a>
+                        </li>
+                      </ul>
+                    </li>
+                    <li class="nav-item dropdown pointer">
+                      <a href="whatwedo.html" class="nav-link whatwedo" data-bs-toggle="">Our Services</a>
+                    </li>
+                    <li class="nav-item dropdown pointer">
+                      <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Use Cases</a>
+                      <ul class="dropdown-menu">
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="index.html#MetaRealty">MetaRealty</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="index.html#gmc_car">3D Car Configurator</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="index.html#Virtual_Fashion">Fashion-IX</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="index.html#Virtual_Mart">Virtual Mart</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="index.html#InteractiveVR">Virtual Experience Center</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="index.html#ArCampaignPro">AR Campaign Pro</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="index.html#VirtualMuseum">Virtual Museum</a>
+                        </li>
+                      </ul>
+                    </li>
+                    <li class="nav-item dropdown pointer">
+                      <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Technology</a>
+                      <ul class="dropdown-menu">
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="technology.html">Augmented reality</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="technology.html#Virtual_Reality">Virtual Reality</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="technology.html#Digital_Twin">Digital Twin</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="technology.html#Unity_UnReal">Unreal / Unity</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="technology.html#ThreeJS">Three.js</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="technology.html#Babylonjs">Babylon.js</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="technology.html#Artificial_Intelligence">AI & ML</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="technology.html#Web_AR">Web AR</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="technology.html#VisionOS">Vision OS</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="technology.html#Oculus">Oculus</a>
+                        </li>
+                      </ul>
+                    </li>
+                    <li class="nav-item dropdown pointer">
+                      <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Careers</a>
+                      <ul class="dropdown-menu">
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="career.html#position_dpdn">Job Openings </a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="blog.html">Blogs </a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="career.html#position_dpdn">Internships</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="career.html#employees">Employee Stories</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="career.html#contact">Submission </a>
+                        </li>
+                      </ul>
+                    </li>
+                    <li class="nav-item dropdown pointer">
+                      <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Resources</a>
+                      <ul class="dropdown-menu">
+                        <li class="dropdown dropdown-submenu dropend">
+                          <a class="dropdown-item dropdown-toggle" data-bs-toggle="dropdown">Photo Gallery</a>
+                          <ul class="dropdown-menu">
+                            <li class="nav-item">
+                              <a class="dropdown-item" href="gallery.html">Events</a>
+                            </li>
+                            <li class="nav-item">
+                              <a class="dropdown-item" href="gallery.html">Office Life</a>
+                            </li>
+                          </ul>
+                        </li>
+                        <li class="dropdown dropdown-submenu dropend">
+                          <a class="dropdown-item dropdown-toggle" data-bs-toggle="dropdown">Press</a>
+                          <ul class="dropdown-menu">
+                            <li class="nav-item">
+                              <a style="color: #999" class="dropdown-item">News Articles</a>
+                            </li>
+                            <li class="nav-item">
+                              <a style="color: #999" class="dropdown-item">Media Coverage</a>
+                            </li>
+                            <li class="nav-item">
+                              <a style="color: #999" class="dropdown-item">Press Release</a>
+                            </li>
+                          </ul>
+                        </li>
+                        <li class="dropdown dropdown-submenu dropend">
+                          <a class="dropdown-item dropdown-toggle" data-bs-toggle="dropdown">Events/Workshops</a>
+                          <ul class="dropdown-menu">
+                            <li class="nav-item">
+                              <a class="dropdown-item" style="color: #999">Upcoming Events</a>
+                            </li>
+                            <li class="nav-item">
+                              <a class="dropdown-item" style="color: #999">Past Events</a>
+                            </li>
+                            <li class="nav-item">
+                              <a class="dropdown-item" style="color: #999">Registration</a>
+                            </li>
+                          </ul>
+                        </li>
+                        <li class="dropdown dropdown-submenu dropend">
+                          <a class="dropdown-item dropdown-toggle" data-bs-toggle="dropdown">Downloads</a>
+                          <ul class="dropdown-menu">
+                            <li class="nav-item">
+                              <a class="dropdown-item" href="download.html">Brochure</a>
+                            </li>
+                            <li class="nav-item">
+                              <a class="dropdown-item" href="download.html">Whitepapers</a>
+                            </li>
+                            <li class="nav-item">
+                              <a class="dropdown-item" href="download.html">eBooks</a>
+                            </li>
+                          </ul>
+                        </li>
+                      </ul>
+                    </li>
+                    <li class="nav-item d-flex align-items-center z-index1 py-3 py-lg-0">
+                      <a target="_blank" href="https://calendly.com/we-metanerds/live-product-demo?month=2024-07" class="fs-15 px-3 py-1 header_btn text-black pointer">Schedule a Demo</a>
+                    </li>
+                  </ul>
+                  <!-- /.navbar-nav -->
+                  <div class="offcanvas-footer d-lg-none">
+                    <div>
+                      <a href="mailto:first.last@email.com" class="link-inverse mt-2 text-white position-relative z-1">we@metavian.tech</a>
+                      <p class="text-white position-relative z-1 mb-4"> (+91) 98208 10222 </p>
+                      <nav class="nav social social-white">
+                        <a target="_blank" href="https://x.com/i/flow/login?redirect_after_login=%2FWeMetanerds"><i class="uil uil-x-twitter"></i></a>
+                        <a target="_blank" href="https://www.facebook.com/metaviantech"><i class="uil uil-facebook-f"></i></a>
+                        <a target="_blank" href="https://www.linkedin.com/company/metavian-technologies/"><i class="uil uil-linkedin"></i></a>
+                        <a target="_blank" href="https://www.instagram.com/metaviantech/"><i class="uil uil-instagram"></i></a>
+                        <a target="_blank" href="https://www.youtube.com/@metaviantechnologies"><i class="uil uil-youtube"></i></a>
+                      </nav>
+                      <!-- /.social -->
+                    </div>
+                  </div>
+                  <!-- /.offcanvas-footer -->
+                </div>
+                <!-- /.offcanvas-body -->
+              </div>
+              <!-- /.navbar-collapse -->
+              <div class="navbar-other d-sm-flex d-lg-none w-100 d-flex ms-lg-8">
+                <ul class="navbar-nav flex-row align-items-center ms-auto">
+                  <li class="nav-item d-lg-none">
+                    <button class="hamburger offcanvas-nav-btn">
+                      <span></span>
+                      <span></span>
+                      <span></span>
+                    </button>
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <!-- /.navbar-other -->
+          </div>
+          <!-- /.navbar-collapse-wrapper -->
+          <!-- <div class="nav_menu position-absolute h-75 bg-white">
+        <p>menu</p>
+      </div> -->
+        </div>
+        <!-- <div class="menu_bar w-100 h-50 position-absolute bg-white left-0">
+      <h1>menu bar</h1>
+    </div> -->
+        <!-- /.container -->
+      </nav>
+      <!-- /.navbar -->
+    </header>
+    <script>
+      // const hamburger_wrapper = document.querySelector(".hamburger");
+      // hamburger_wrapper.addEventListener("click", () => {
+      //   hamburger_wrapper.classList.toggle("active");
+      // });
+      const offcanvas = document.querySelector(".offcanvas");
+      const backdrop = document.querySelector(".offcanvas-backdrop");
+      const hamburger = document.querySelector(".hamburger");
+      const hambar = document.querySelectorAll(".hamburger span");
+      const navbar = document.getElementById("navbar_bg");
+      const logo = document.querySelector(".logo");
+      const logosrc = "./assets/img/268x52_Logo_Green.png";
+      // hamburger.addEventListener("click", function () {
+      //   hamburger.classList.toggle("active");
+      // });
+      // Function to remove 'active' class when 'show' class is removed from offcanvas
+      const handleOffcanvasState = () => {
+        if (!offcanvas.classList.contains("show")) {
+          hamburger.classList.toggle("active");
+          if (window.scrollY > 50 && navbar.classList.contains("scrolled")) {
+            return;
+          }
+          navbar.classList.toggle("scrolled");
+          // hambar.forEach((bar) => bar.classList.toggle("hamburger_change"));
+          // logo.src = logosrc;
+        }
+        // else if (!navbar[1].classList.contains("hamburger_change")) {
+        // navbar.classList.remove("scrolled");
+        // hambar.forEach((bar) => bar.classList.remove("hamburger_change"));
+        // navbar.classList.remove("scrolled");
+        // hambar.forEach((bar) => bar.classList.remove("hamburger_change"));
+        // }
+      };
+      // Listen for class changes to the offcanvas element
+      const observer = new MutationObserver(handleOffcanvasState);
+      // Observe changes in attributes (like class) of the offcanvas element
+      observer.observe(offcanvas, {
+        attributes: true,
+        attributeFilter: ["class"]
+      });
+      // Get the navbar element
+      // Function to check if the page is scrolled
+      window.addEventListener("scroll", function() {
+        if (window.scrollY > 50) {
+          navbar.classList.add("scrolled");
+          // hambar.forEach((bar) => bar.classList.add("hamburger_change"));
+        } else if (!offcanvas.classList.contains("show")) {
+          navbar.classList.remove("scrolled");
+          // hambar.forEach((bar) => bar.classList.remove("hamburger_change"));
+        }
+      });
+    </script>
+    <!-- /header -->
+    <div class="snapcontainer wrapper" id="top_element">
+      <section id="MetaRealty" class="wrapper snapelement snap position-relative bg-dark">
+        <video muted autoplay loop id="myVideo" class="bg_videos w-100 h-100" poster="./assets/videos/Metarealty.jpg">
+          <source src="./assets/videos/Meta_Realty1.mp4" type="video/mp4" /> Your browser does not support the video tag.
+        </video>
+        <div class="container position-relative h-100">
+          <label data-aos="fade-up" data-aos-delay="300" data-aos-duration="1200" class="switch">
+            <i id="myBtn" onclick="mySoundFunction(this)" class="uil uil-volume-mute volume_icon toggleBtn"></i>
+          </label>
+          <div class="col-lg-6 col-md-8 position-absolute bottom-15">
+            <h1 class="fs-80 ls-xl text-white text-shadow animate__animated animate__zoomIn animate__delay-1s"> MetaRealty </h1>
+            <h1 class="fs-80 ls-xl text-white text-shadow animate__animated animate__zoomIn animate__delay-1s position-relative Hero1_text"> VR ArchViz </h1>
+            <h2 class="fs-25 d-none d-md-block mb-4 text-white fw-light animate__animated animate__zoomIn animate__delay-2s position-relative hero1_para"> A Revolutionary Way to Experience and Showcase ArchViz Projects with Spatial Vision </h2>
+            <div class="d-flex flex-column flex-md-row align-items-center">
+              <!-- <a
+                  style="
+                    border: 3px solid #fff;
+                    z-index: 1000;
+                    position: relative;
+                  "
+                  href="https://metarealty.tech/"
+                  target="_blank"
+                  class="fs-25 border-white z-3 px-8 py-2 text-white bg-black rounded-pill opacity-50 pointer"
+                >
+                  Explore More
+                </a> -->
+              <a id="metarealty_video_btn" style="
+                    border: 3px solid #fff;
+                    z-index: 1000;
+                    position: relative;
+                  " class="fs-25 border-white z-3 px-8 py-2 m-2 mx-0 mx-md-2 text-white bg-black rounded-pill opacity-50 pointer"> Demo Video </a>
+            </div>
+          </div>
+        </div>
+        <a id="Metarealty_scroll" onclick="scrollFunction('2')" class="position-absolute scroll_icon pointer d-flex justify-content-center w-100">
+          <i class="uil uil-angle-double-down"></i>
+        </a>
+      </section>
+      <section id="gmc_car" class="wrapper snapelement snap position-relative bg-dark">
+        <video muted autoplay loop id="myVideo2" class="bg_videos" poster="./assets/videos/Gmc.jpg">
+          <source src="./assets/videos/3D_Car_Configurator1.mp4" type="video/mp4" /> Your browser does not support the video tag.
+        </video>
+        <div class="container position-relative h-100">
+          <label data-aos="fade-up" data-aos-delay="300" data-aos-duration="1200" class="switch">
+            <i id="myBtn2" onclick="mySoundFunction(this)" class="uil uil-volume-mute volume_icon toggleBtn"></i>
+          </label>
+          <div class="col-lg-6 col-md-8 position-absolute bottom-15">
+            <h1 class="fs-80 ls-xl text-white text-shadow mb-3 animate__animated animate__zoomIn animate__delay-1s"> 3D VR Car </h1>
+            <h1 class="fs-80 ls-xl text-white text-shadow animate__animated animate__zoomIn animate__delay-1s position-relative Hero1_text"> Configurator </h1>
+            <h2 class="fs-25 d-none d-md-block mb-4 fw-light text-white animate__animated animate__zoomIn animate__delay-2s position-relative hero1_para"> Elevate your automotive business with our cutting-edge VR 3D Car Configurator. </h2>
+            <div class="d-flex flex-column flex-md-row align-items-center">
+              <a style="border: 3px solid #fff" href="https://gmc.metavian.io/" target="_blank" class="fs-25 border-white px-8 py-2 text-white bg-black rounded-pill opacity-50 pointer">Live Demo </a>
+              <!-- <a
+                  id="car_config_video_btn"
+                  style="
+                    border: 3px solid #fff;
+                    z-index: 1000;
+                    position: relative;
+                  "
+                  class="fs-25 border-white z-3 px-8 py-2 m-2 mx-0 mx-md-2 text-white bg-black rounded-pill opacity-50 pointer"
+                >
+                  Demo Video
+                </a> -->
+            </div>
+          </div>
+        </div>
+        <!-- /column -->
+        <!-- /.row -->
+        <!-- /.swiper-static -->
+        <!-- </div> -->
+        <!-- /.swiper-container -->
+        <a id="Metarealty_scroll" onclick="scrollFunction('3')" class="position-absolute scroll_icon pointer d-flex justify-content-center w-100 pointer">
+          <i class="uil uil-angle-double-down"></i>
+        </a>
+      </section>
+      <section id="Virtual_Fashion" class="wrapper snapelement snap position-relative bg-dark">
+        <video muted autoplay loop id="myVideo3" class="bg_videos" poster="./assets/videos/FashionIX.jpg">
+          <source src="./assets/videos/Virtual_Fashion1.mp4" type="video/mp4" /> Your browser does not support the video tag.
+        </video>
+        <div class="container position-relative w-100 h-100">
+          <label data-aos="fade-up" data-aos-delay="300" data-aos-duration="1200" class="switch">
+            <i id="myBtn3" onclick="mySoundFunction(this)" class="uil uil-volume-mute volume_icon toggleBtn"></i>
+          </label>
+          <div class="col-lg-6 col-md-8 position-absolute bottom-15">
+            <h1 class="fs-80 ls-xl text-white text-shadow animate__animated animate__zoomIn animate__delay-1s"> Fashion-X </h1>
+            <h1 class="fs-80 ls-xl text-white text-shadow animate__animated animate__zoomIn animate__delay-1s position-relative Hero1_text"> Virtual Store </h1>
+            <h2 class="fs-25 d-none d-md-block mb-4 fw-light text-white mb-0 animate__animated animate__zoomIn animate__delay-2s position-relative hero1_para"> Embrace the future of smart shopping with AR-VR enhanced try-ons, sustainable choices, and unparalleled convenience. </h2>
+            <div class="d-flex flex-column flex-md-row align-items-center">
+              <a style="border: 3px solid #fff" href="https://fashionix.metavian.io/" target="_blank" class="fs-25 border-white px-8 py-2 text-white bg-black rounded-pill opacity-50 pointer">Live Demo</a>
+              <!-- <a
+                  id="fashionix_video_btn"
+                  style="
+                    border: 3px solid #fff;
+                    z-index: 1000;
+                    position: relative;
+                  "
+                  class="fs-25 border-white z-3 px-8 py-2 m-2 mx-0 mx-md-2 text-white bg-black rounded-pill opacity-50 pointer"
+                >
+                  Demo Video
+                </a> -->
+            </div>
+          </div>
+        </div>
+        <!-- /column -->
+        <!-- /.swiper-static -->
+        <!-- </div> -->
+        <!-- /.swiper-container -->
+        <a id="Metarealty_scroll" onclick="scrollFunction('4')" class="position-absolute scroll_icon pointer d-flex justify-content-center w-100 pointer">
+          <i class="uil uil-angle-double-down"></i>
+        </a>
+      </section>
+      <section id="Virtual_Mart" class="wrapper snapelement snap position-relative bg-dark">
+        <video muted autoplay loop id="myVideo4" class="bg_videos" poster="./assets/videos/VirtualMart.jpg">
+          <source src="./assets/videos/Virtual_Mart1.mp4" type="video/mp4" /> Your browser does not support the video tag.
+        </video>
+        <div class="container position-relative h-100">
+          <label data-aos="fade-up" data-aos-delay="300" data-aos-duration="1200" class="switch">
+            <i id="myBtn4" onclick="mySoundFunction(this)" class="uil uil-volume-mute volume_icon toggleBtn"></i>
+          </label>
+          <div class="col-lg-6 col-md-8 position-absolute bottom-15">
+            <h1 class="fs-80 ls-xl text-white text-shadow animate__animated animate__zoomIn animate__delay-1s"> Virtual Mart </h1>
+            <h1 class="fs-80 ls-xl text-white text-shadow animate__animated animate__zoomIn animate__delay-1s position-relative Hero1_text"> VR Retail </h1>
+            <h2 class="fs-25 d-none d-md-block mb-4 fw-light text-white mb-0 animate__animated animate__zoomIn animate__delay-2s position-relative hero1_para"> Shaping a New Standard in Online Shopping Using VR Technology with User-Centric Design to Redefine the Retail Experience </h2>
+            <!-- <a
+                style="border: 3px solid #fff"
+                href="https://www.youtube.com/watch?v=_-fzzRIuS0o"
+                target="_blank"
+                class="fs-25 border-white px-8 py-2 text-white bg-black rounded-pill opacity-50 pointer"
+                >Demo Video</a
+              > -->
+            <a id="virtual_mart_video_btn" style="
+                  border: 3px solid #fff;
+                  z-index: 1000;
+                  position: relative;
+                " class="fs-25 border-white z-3 px-8 py-2 m-2 mx-0 mx-md-2 text-white bg-black rounded-pill opacity-50 pointer"> Demo Video </a>
+          </div>
+        </div>
+        <!-- /.swiper-static -->
+        <!-- </div> -->
+        <!-- /.swiper-container -->
+        <a id="Metarealty_scroll" onclick="scrollFunction('5')" class="position-absolute scroll_icon pointer d-flex justify-content-center w-100 pointer">
+          <i class="uil uil-angle-double-down"></i>
+        </a>
+      </section>
+      <section id="InteractiveVR" class="wrapper snapelement snap position-relative bg-dark">
+        <video muted autoplay loop id="myVideo5" class="bg_videos" poster="./assets/videos/Vr_Exp.jpg">
+          <source src="./assets/videos/InteractiveVR1.mp4" type="video/mp4" /> Your browser does not support the video tag.
+        </video>
+        <div class="container position-relative w-100 h-100">
+          <label data-aos="fade-up" data-aos-delay="300" data-aos-duration="1200" class="switch">
+            <i id="myBtn5" onclick="mySoundFunction(this)" class="uil uil-volume-mute volume_icon toggleBtn"></i>
+          </label>
+          <div class="col-lg-8 col-md-10 position-absolute bottom-15">
+            <h1 class="fs-80 ls-xl text-white text-shadow animate__animated animate__zoomIn animate__delay-1s"> Virtual </h1>
+            <h1 class="fs-80 ls-xl text-white text-shadow animate__animated animate__zoomIn animate__delay-1s position-relative Hero1_text"> Experience Centre </h1>
+            <h2 class="fs-25 d-none d-md-block mb-4 fw-light text-white mb-0 animate__animated animate__zoomIn animate__delay-2s position-relative hero1_para"> Redefining VR Experience Practices Across Industries with Innovative Technology Solution </h2>
+            <!-- <a
+                style="border: 3px solid #fff"
+                target="_blank"
+                href="https://www.youtube.com/watch?v=Cpb5E1oEfrw&t=16s"
+                class="fs-25 border-white px-8 py-2 text-white bg-black rounded-pill opacity-50 pointer"
+                >Demo Video</a
+              > -->
+            <a id="virtual_experience_center_video_btn" style="
+                  border: 3px solid #fff;
+                  z-index: 1000;
+                  position: relative;
+                " class="fs-25 border-white z-3 px-8 py-2 m-2 mx-0 mx-md-2 text-white bg-black rounded-pill opacity-50 pointer"> Demo Video </a>
+          </div>
+          <!-- /.container -->
+        </div>
+        <!-- /.swiper-static -->
+        <!-- </div> -->
+        <!-- /.swiper-container -->
+        <a id="Metarealty_scroll" onclick="scrollFunction('6')" class="position-absolute scroll_icon pointer d-flex justify-content-center w-100 pointer">
+          <i class="uil uil-angle-double-down"></i>
+        </a>
+      </section>
+      <section id="VirtualMuseum" class="wrapper snapelement snap position-relative bg-dark">
+        <video muted autoplay loop id="myVideo7" class="bg_videos" poster="./assets/videos/Virtual_Musium.jpg">
+          <source src="./assets/videos/VR_Museum_1.mp4" type="video/mp4" /> Your browser does not support the video tag.
+        </video>
+        <div class="container position-relative w-100 h-100">
+          <label data-aos="fade-up" data-aos-delay="300" data-aos-duration="1200" class="switch">
+            <i id="myBtn7" onclick="mySoundFunction(this)" class="uil uil-volume-mute volume_icon toggleBtn"></i>
+          </label>
+          <div class="col-lg-6 col-md-8 position-absolute bottom-15">
+            <h1 class="fs-80 ls-xl text-white text-shadow animate__animated animate__zoomIn animate__delay-1s"> Virtual </h1>
+            <h1 class="fs-80 ls-xl text-white text-shadow animate__animated animate__zoomIn animate__delay-1s position-relative Hero1_text"> Museum </h1>
+            <h2 class="fs-25 mb-4 d-none d-md-block fw-light text-white mb-0 animate__animated animate__zoomIn animate__delay-2s position-relative hero1_para"> Transforming Engagement with AI-Powered AR Instances, Enhancing Interactions Without the Need for App Downloads </h2>
+            <div class="d-flex flex-column flex-md-row align-items-center">
+              <a style="border: 3px solid #fff" target="_blank" href="https://s1.metavian.io/" class="fs-25 border-white px-8 py-2 text-white bg-black rounded-pill opacity-50 pointer">Live Demo</a>
+              <!-- <a
+                  id="virtual_museum_video_btn"
+                  style="
+                    border: 3px solid #fff;
+                    z-index: 1000;
+                    position: relative;
+                  "
+                  class="fs-25 border-white z-3 px-8 py-2 m-2 mx-0 mx-md-2 text-white bg-black rounded-pill opacity-50 pointer"
+                >
+                  Demo Video
+                </a> -->
+            </div>
+          </div>
+          <!-- /.container -->
+        </div>
+        <!-- /.swiper-static -->
+        <!-- </div> -->
+        <!-- /.swiper-container -->
+        <a id="Metarealty_scroll" onclick="scrollFunction('7')" class="position-absolute scroll_icon pointer d-flex justify-content-center w-100 pointer">
+          <i class="uil uil-angle-double-down"></i>
+        </a>
+      </section>
+      <section id="ArCampaignPro" class="wrapper snapelement snap position-relative bg-dark">
+        <!-- <video muted autoplay loop id="myVideo6" class="bg_videos">
+            <source
+              src="./assets/videos/InteractiveVR1.mp4"
+              type="video/mp4"
+            />
+          </video> -->
+        <div class="container position-relative w-100 h-100">
+          <!-- <label
+              data-aos="fade-up"
+              data-aos-delay="300"
+              data-aos-duration="1200"
+              class="switch"
+            >
+              <i
+                id="myBtn6"
+                onclick="mySoundFunction(this)"
+                class="uil uil-volume-mute volume_icon toggleBtn"
+              ></i>
+            </label> -->
+          <div class="col-lg-6 col-md-8 position-absolute bottom-15">
+            <h1 class="fs-80 ls-xl text-white text-shadow animate__animated animate__zoomIn animate__delay-1s"> AR </h1>
+            <h1 class="fs-80 ls-xl text-white text-shadow animate__animated animate__zoomIn animate__delay-1s position-relative Hero1_text"> Campaign Pro </h1>
+            <h2 class="fs-16 fs-md-25 mb-4 d-none d-md-block fw-light text-white mb-0 animate__animated animate__zoomIn animate__delay-2s position-relative hero1_para"> Transforming Engagement with AI-Powered AR Instances, Enhancing Interactions Without the Need for App Downloads </h2>
+            <div class="d-flex flex-column flex-md-row align-items-center">
+              <a style="border: 3px solid #fff" target="_blank" href="https://golam.metavian.io/" class="fs-25 border-white px-8 py-2 text-white bg-black rounded-pill opacity-50 pointer">Live Demo</a>
+              <!-- <a
+                  id="ARC_pro_video_btn"
+                  style="
+                    border: 3px solid #fff;
+                    z-index: 1000;
+                    position: relative;
+                  "
+                  class="fs-25 border-white z-3 px-8 py-2 m-2 mx-0 mx-md-2 text-white bg-black rounded-pill opacity-50 pointer"
+                >
+                  Demo Video
+                </a> -->
+            </div>
+            <!-- /.row -->
+          </div>
+          <!-- /.container -->
+        </div>
+        <!-- /.swiper-static -->
+        <!-- </div> -->
+        <!-- /.swiper-container -->
+        <a id="Metarealty_scroll" onclick="scrollFunction('8')" class="position-absolute scroll_icon pointer d-flex justify-content-center w-100 pointer">
+          <i class="uil uil-angle-double-down"></i>
+        </a>
+      </section>
+      <section id="XVR" class="wrapper snapelement snap position-relative bg-dark">
+        <!-- <video muted autoplay loop id="myVideo6" class="bg_videos">
+            <source
+              src="./assets/videos/InteractiveVR1.mp4"
+              type="video/mp4"
+            />
+          </video> -->
+        <div class="container position-relative w-100 h-100">
+          <!-- <label
+              data-aos="fade-up"
+              data-aos-delay="300"
+              data-aos-duration="1200"
+              class="switch"
+            >
+              <i
+                id="myBtn6"
+                onclick="mySoundFunction(this)"
+                class="uil uil-volume-mute volume_icon toggleBtn"
+              ></i>
+            </label> -->
+          <div class="col-lg-6 col-md-8 position-absolute bottom-15">
+            <h1 class="fs-80 ls-xl text-gray text-shadow animate__animated animate__zoomIn animate__delay-1s"> XVR </h1>
+            <h2 class="fs-16 fs-md-25 mt-4 d-none d-md-block fw-light text-black mb-0 animate__animated animate__zoomIn animate__delay-2s position-relative hero1_para"> India's First Consumer Grade VR Headset </h2>
+            <a style="border: 3px solid #fff" target="_blank" href="https://xvr.metavian.io/" class="fs-25 border-white px-8 py-2 text-white bg-black rounded-pill opacity-50 pointer">Live Demo</a>
+            <!-- /.row -->
+          </div>
+          <!-- /.container -->
+        </div>
+        <!-- /.swiper-static -->
+        <!-- </div> -->
+        <!-- /.swiper-container -->
+        <a id="Metarealty_scroll" onclick="scrollFunction('8')" class="position-absolute scroll_icon pointer d-flex justify-content-center w-100 pointer">
+          <i class="uil uil-angle-double-down"></i>
+        </a>
+      </section>
+      <section id="KTS_4" class="wrapper snapelement snap position-relative bg-dark">
+        <!-- <video muted autoplay loop id="myVideo6" class="bg_videos">
+            <source
+              src="./assets/videos/InteractiveVR1.mp4"
+              type="video/mp4"
+            />
+          </video> -->
+        <div class="container position-relative w-100 h-100">
+          <!-- <label
+              data-aos="fade-up"
+              data-aos-delay="300"
+              data-aos-duration="1200"
+              class="switch"
+            >
+              <i
+                id="myBtn6"
+                onclick="mySoundFunction(this)"
+                class="uil uil-volume-mute volume_icon toggleBtn"
+              ></i>
+            </label> -->
+          <div class="col-lg-6 col-md-8 position-absolute bottom-15">
+            <h1 class="fs-80 ls-xl text-white text-shadow animate__animated animate__zoomIn animate__delay-1s"> VR FILM </h1>
+            <h1 class="fs-80 ls-xl text-white text-shadow animate__animated animate__zoomIn animate__delay-1s position-relative Hero1_text"> - KTS 4.0 </h1>
+            <h2 class="fs-16 fs-md-25 mt-4 d-none d-md-block fw-light text-white mb-0 animate__animated animate__zoomIn animate__delay-2s position-relative hero1_para"> India's First Consumer Grade VR Headset </h2>
+            <div class="d-flex flex-column flex-md-row align-items-center">
+              <!-- <a
+                  style="border: 3px solid #fff"
+                  target="_blank"
+                  href="https://kts.metavian.io"
+                  class="fs-25 border-white px-8 py-2 text-white bg-black rounded-pill opacity-50 pointer"
+                  >Live Demo</a
+                > -->
+              <a id="KTS_video_btn" style="
+                    border: 3px solid #fff;
+                    z-index: 1000;
+                    position: relative;
+                  " class="fs-25 border-white z-3 px-8 py-2 m-2 mx-0 mx-md-2 text-white bg-black rounded-pill opacity-50 pointer"> Demo Video </a>
+            </div>
+            <!-- /.row -->
+          </div>
+          <!-- /.container -->
+        </div>
+        <!-- /.swiper-static -->
+        <!-- </div> -->
+        <!-- /.swiper-container -->
+        <a id="Metarealty_scroll" onclick="scrollFunction('8')" class="position-absolute scroll_icon pointer d-flex justify-content-center w-100 pointer">
+          <i class="uil uil-angle-double-down"></i>
+        </a>
+      </section>
+    </div>
+    <section class="wrapper snap bg-light min-vh-170 blog_section">
+      <div class="container py-12 py-md-py-12">
+        <h1 class="fs-40 py-5">Market Trends in AR/VR</h1>
+        <div class="row gx-lg-8 gx-xl-12">
+          <div class="col-lg-8">
+            <div id="parent_container" class="">
+              <div id="blog_container"></div>
+            </div>
+            <!-- /.blog -->
+            <!-- /nav -->
+          </div>
+          <!-- /column -->
+          <aside class="col-lg-4 sidebar mt-8 mt-lg-6">
+            <div class="widget">
+              <form class="search-form">
+                <div class="form-floating mb-0">
+                  <input id="search-form" type="text" class="form-control" placeholder="Search" />
+                  <label for="search-form">Search</label>
+                </div>
+              </form>
+              <!-- /.search-form -->
+            </div>
+            <!-- /.widget -->
+            <div class="widget">
+              <h4 id="category_title" class="widget-title mb-3"></h4>
+              <p id="category_summury"></p>
+              <nav class="nav social">
+                <a target="_blank" href="https://x.com/i/flow/login?redirect_after_login=%2FWeMetanerds"><i class="uil uil-x-twitter"></i></a>
+                <a target="_blank" href="https://www.facebook.com/metaviantech"><i class="uil uil-facebook-f"></i></a>
+                <a target="_blank" href="https://www.linkedin.com/company/metavian-technologies/"><i class="uil uil-linkedin"></i></a>
+                <a target="_blank" href="https://www.instagram.com/metaviantech/"><i class="uil uil-instagram"></i></a>
+                <a target="_blank" href="https://www.youtube.com/@metaviantechnologies"><i class="uil uil-youtube"></i></a>
+              </nav>
+              <!-- /.social -->
+            </div>
+            <!-- /.widget -->
+            <div class="widget">
+              <h4 class="widget-title mb-3">Popular Posts</h4>
+              <ul id="popularposts_container" class="image-list">
+                <!-- <li>
+      <figure class="rounded">
+        <a href="./blog-post.html"
+          ><img src="./assets/img/photos/a1.jpg" alt=""
+        /></a>
+      </figure>
+      <div class="post-content">
+        <h6 class="mb-2">
+          <a class="link-dark" href="./blog-post.html"
+            >Magna Mollis Ultricies</a
+          >
+        </h6>
+        <ul class="post-meta">
+          <li class="post-date">
+            <i class="uil uil-calendar-alt"></i><span>26 Mar 2022</span>
+          </li>
+          <li class="post-comments">
+            <a ><i class="uil uil-comment"></i>3</a>
+          </li>
+        </ul>
+      </div>
+    </li>
+    <li>
+      <figure class="rounded">
+        <a href="./blog-post.html"
+          ><img src="./assets/img/photos/a2.jpg" alt=""
+        /></a>
+      </figure>
+      <div class="post-content">
+        <h6 class="mb-2">
+          <a class="link-dark" href="./blog-post.html"
+            >Ornare Nullam Risus</a
+          >
+        </h6>
+        <ul class="post-meta">
+          <li class="post-date">
+            <i class="uil uil-calendar-alt"></i><span>16 Feb 2022</span>
+          </li>
+          <li class="post-comments">
+            <a ><i class="uil uil-comment"></i>6</a>
+          </li>
+        </ul>
+      </div>
+    </li>
+    <li>
+      <figure class="rounded">
+        <a href="./blog-post.html"
+          ><img src="./assets/img/photos/a3.jpg" alt=""
+        /></a>
+      </figure>
+      <div class="post-content">
+        <h6 class="mb-2">
+          <a class="link-dark" href="./blog-post.html"
+            >Euismod Nullam Fusce</a
+          >
+        </h6>
+        <ul class="post-meta">
+          <li class="post-date">
+            <i class="uil uil-calendar-alt"></i><span>8 Jan 2022</span>
+          </li>
+          <li class="post-comments">
+            <a ><i class="uil uil-comment"></i>5</a>
+          </li>
+        </ul>
+      </div>
+    </li> -->
+              </ul>
+              <!-- /.image-list -->
+            </div>
+            <!-- /.widget -->
+            <div class="widget">
+              <h4 class="widget-title mb-3">Categories</h4>
+              <ul class="unordered-list bullet-primary text-reset">
+                <li><a>Teamwork (21)</a></li>
+                <li><a>Ideas (19)</a></li>
+                <li><a>Workspace (16)</a></li>
+                <li><a>Meeting (12)</a></li>
+                <li><a>Business Tips (14)</a></li>
+              </ul>
+            </div>
+            <!-- /.widget -->
+            <div class="widget">
+              <h4 class="widget-title mb-3">Tags</h4>
+              <ul class="list-unstyled tag-list">
+                <li>
+                  <a class="btn btn-soft-ash btn-sm rounded-pill">Metaverse</a>
+                </li>
+                <li>
+                  <a class="btn btn-soft-ash btn-sm rounded-pill">Virtual Reality</a>
+                </li>
+                <li>
+                  <a class="btn btn-soft-ash btn-sm rounded-pill">AI & Ml</a>
+                </li>
+                <li>
+                  <a class="btn btn-soft-ash btn-sm rounded-pill">Augmented Reality</a>
+                </li>
+                <li>
+                  <a class="btn btn-soft-ash btn-sm rounded-pill">Vision OS</a>
+                </li>
+                <li><a class="btn btn-soft-ash btn-sm rounded-pill">Web AR</a></li>
+                <li>
+                  <a class="btn btn-soft-ash btn-sm rounded-pill">Oculus</a>
+                </li>
+              </ul>
+            </div>
+            <script>
+              function getParameterByName(name) {
+                const url = new URL(window.location.href);
+                return url.searchParams.get(name);
+              }
+              const categoryTitle = document.getElementById("category_title");
+              const categorySummury = document.getElementById("category_summury");
+              document.addEventListener("DOMContentLoaded", () => {
+                const postsContainer = document.getElementById("popularposts_container");
+                const tagList = document.querySelector(".tag-list");
+                fetch("https://backend.metavian.tech/blog/publishblogs", {
+                  method: "GET",
+                  headers: {
+                    "Content-Type": "application/json",
+                  },
+                }).then((response) => response.json()).then((data) => {
+                  const blogs = data;
+                  blogs.slice(0, 3).forEach((blog, i) => {
+                    const listItem = document.createElement("li");
+                    listItem.innerHTML = `
+      <figure class="rounded">
+        <a href="blog-post.html?id=${blog.id}">
+          <img src="${blog.media[0]?.url || ""}" alt="${
+            blog.media[0]?.id || "no image "
+          }" />
+        </a>
+      </figure>
+      <div class="post-content">
+        <h6 class="mb-2">
+          <a class="link-dark" href="blog-post.html?id=${blog.id}">
+            ${blog.title}
+          </a>
+        </h6>
+        <ul class="post-meta">
+          <li class="post-date">
+            <i class="uil uil-calendar-alt"></i>
+            <span>${blog.date.split("T")[0]}</span>
+          </li>
+          <li class="post-comments">
+            <a ><i class="uil uil-comment"></i>${i + 1}</a>
+          </li>
+        </ul>
+      </div>
+    `;
+                    postsContainer.appendChild(listItem);
+                  });
+                });
+              });
+              // blogId = getParameterByName("id");
+              // const blog = blog_data.website.blogSection.posts.find((b) => b.id == blogId);
+              // console.log("blog data", blog);
+              // categoryTitle.textContent = `${blog.category}`;
+              // categorySummury.textContent = `${blog.summary}`;
+            </script>
+          </aside>
+          <!-- /column .sidebar -->
+        </div>
+        <!-- /.row -->
+      </div>
+      <!-- /.container -->
+    </section>
+    <!-- footer -->
+    <footer class="snap hero_footer">
+      <div class="container">
+        <div class="row gy-1 gy-lg-0 py-9 py-md-8">
+          <div class="col-md-4 col-lg-3">
+            <div class="widget text-center text-sm-start">
+              <img style="transform: scaleX(-1)" class="footer_logo" src="./assets/img/service2/Head_skeleton.svg" srcset="./assets/img/service2/Head_skeleton.svg 2x" alt="metavian logo" />
+              <div style="width: 2rem;"></div>
+              <img style="width: 8rem;" class="py-3" src="./assets/img/service2/footer_text_img.png" srcset="./assets/img/service2/footer_text_img.png 2x" alt="footer text image" />
+              <!-- <p class="mb-1 text-black fw-bold text-uppercase">
+ 
+        Step into
+        <br />
+        the future
+        <br />
+        with us!
+      </p> -->
+              <nav style="right: 10px" class="nav d-flex justify-content-sm-start justify-content-center social  position-relative">
+                <a target="_blank" href="https://x.com/i/flow/login?redirect_after_login=%2FWeMetanerds"><i class="uil uil-x-twitter"></i></a>
+                <a target="_blank" href="https://www.facebook.com/metaviantech"><i class="uil uil-facebook-f"></i></a>
+                <a target="_blank" href="https://www.linkedin.com/company/metavian-technologies/"><i class="uil uil-linkedin"></i></a>
+                <a target="_blank" href="https://www.instagram.com/metaviantech/"><i class="uil uil-instagram"></i></a>
+                <a target="_blank" href="https://www.youtube.com/@metaviantechnologies"><i class="uil uil-youtube"></i></a>
+              </nav>
+              <!-- /.social -->
+            </div>
+            <!-- /.widget -->
+          </div>
+          <!-- /column -->
+          <div class="col-md-4 col-lg-3 py-3 py-md-0">
+            <div class="widget text-center text-sm-start">
+              <h4 class="footer_widget widget-title "> Reach Us </h4>
+              <address class="pe-xl-8 pe-xxl-10 text-black fw-bold"> Metavian Technologies Pvt Ltd, <br class="d-block d-md-none" /> C205, Neelkanth Business Park,<br class="d-block d-md-none" />Vidyavihar (W), Mumbai - 400087 </address>
+              <a class="text-black fw-bold" href="mailto:#"><i style="font-size: 24px; margin-right: 4px" class="uil uil-fast-mail footer_icons"></i><span class="text-black">we@metavian.tech</span></a>
+              <br class="" />
+              <a style="position: relative; bottom: 15px" class="text-black fw-bold">
+                <i class="uil uil-phone footer_icons"></i> (+91) 98208 10222 </a>
+            </div>
+            <!-- /.widget -->
+          </div>
+          <!-- /column -->
+          <div class="col-md-4 col-lg-3">
+            <div class="widget text-center text-sm-start">
+              <h4 class="widget-title read_more pointer"> Learn More <i class="uil uil-angle-down fw-bolder d-block d-sm-none"></i>
+              </h4>
+              <ul class="list-unstyled mb-0 hideContnt read_more_content">
+                <a class="d-bock text-black fw-bold fs-md" href="about-us.html">About Us</a>
+                <a class="d-block text-black fw-bold fs-md" target="_blank" href="https://forms.gle/722KyWjghTCBMWks6">Contact Us</a>
+                <a class="d-block text-black fw-bold fs-md" href="about-us.html#our_story">Our Story</a>
+                <a class="d-block text-black fw-bold fs-md" href="career.html">Careers</a>
+                <a class="d-block text-black fw-bold fs-md" href="404.html">Terms of Use</a>
+                <a class="d-block text-black fw-bold fs-md" href="404.html">Privacy Policy</a>
+              </ul>
+              <!-- <ul
+        class="list-unstyled text-reset mb-0 d-block d-md-none"
+      >
+        <li class="nav-item dropdown pointer">
+          <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown"
+            >Learn More</a
+          >
+          <ul class="dropdown-menu">
+            <li class="nav-item">
+              <a class="dropdown-item" href="index.html#MetaRealty"
+                >MetaRealty</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="dropdown-item" href="index.html#gmc_car"
+                >3D Car Configurator</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="dropdown-item" href="index.html#Virtual_Fashion"
+                >Fashion-IX</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="dropdown-item" href="index.html#Virtual_Mart"
+                >Virtual Mart</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="dropdown-item" href="index.html#InteractiveVR"
+                >Virtual Experience Center</a
+              >
+            </li>
+
+            <li class="nav-item">
+              <a class="dropdown-item" href="index.html#ArCampaignPro"
+                >AR Campaign Pro</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="dropdown-item" href="index.html#VirtualMuseum"
+                >Virtual Museum</a
+              >
+            </li>
+          </ul>
+        </li>
+      </ul> -->
+            </div>
+            <!-- /.widget -->
+          </div>
+          <!-- /column -->
+          <div class="col-md-12 col-lg-3 pt-0 pt-sm-2 pt-md-0">
+            <div class="widget">
+              <h4 class="widget-title "> Our Newsletter </h4>
+              <p class="mb-5 text-black fw-bold d-none d-md-block"> Subscribe to our newsletter to get our news and deals delivered to you. </p>
+              <div class="newsletter-wrapper">
+                <!-- Begin Mailchimp Signup Form -->
+                <div id="mc_embed_signup2">
+                  <form id="mc-embedded-subscribe-form2" name="mc-embedded-subscribe-form" class="validate " target="_blank" novalidate>
+                    <div id="mc_embed_signup_scroll2">
+                      <div class="mc-field-group input-group form-floating">
+                        <input type="email" value="" name="EMAIL" class="required email form-control" placeholder="Email Address" id="mce-EMAIL2" />
+                        <label for="mce-EMAIL2">Email Address</label>
+                        <input type="submit" value="Join" name="subscribe" id="mc-embedded-subscribe2" class="btn " style="color: #fff; background-color: #999" />
+                      </div>
+                      <div id="mce-responses2" class="clear">
+                        <div class="response" id="mce-error-response2" style="display: none"></div>
+                        <div class="response" id="mce-success-response2" style="display: none"></div>
+                      </div>
+                      <!-- real people should not fill this in and expect good things - do not remove this or risk form bot signups-->
+                      <div style="position: absolute; left: -5000px" aria-hidden="true">
+                        <input type="text" name="b_ddc180777a163e0f9f66ee014_4b1bcfa0bc" tabindex="-1" value="" />
+                      </div>
+                      <div class="clear"></div>
+                    </div>
+                  </form>
+                </div>
+                <!--End mc_embed_signup-->
+              </div>
+              <!-- /.newsletter-wrapper -->
+            </div>
+            <!-- /.widget -->
+          </div>
+          <!-- /column -->
+          <script>
+            const readMore = document.querySelector(".read_more");
+            const readMoreContent = document.querySelector(".read_more_content");
+            readMore.addEventListener("click", () => {
+              console.log("clicked");
+              readMoreContent.classList.toggle("hideContnt");
+            });
+          </script>
+        </div>
+        <!--/.row -->
+      </div>
+      <div class="sub_footer list-unstyled px-5 py-1 w-100">
+        <!-- <div class="d-flex flex-row">
+    <li class="sub_footer_items px-2 fs-13 fw-light text-gray">
+      Privacy Policy
+    </li>
+    <li
+      class="mx-1 fs-13 fw-light pointer-event sub_footer_items px-2 text-gray"
+    >
+      Terms of Use
+    </li>
+  </div> -->
+        <p class="mb-0 fs-13 mt-md-0 text-black txt-black text-center fw-light text-gray"> © 2025 Metavian Technologies Pvt Ltd,<br class="d-block d-sm-none" /> All rights reserved </p>
+      </div>
+      <!-- /.container -->
+    </footer>
+    <!-- footer -->
+  </div>
+  <!-- video player -->
+  <div id="video_player_container">
+    <div id="close_video"></div>
+    <video id="video_js_player" class="video-js" controls preload="auto" data-setup="{}">
+      <!-- vjs-theme-forest -->
+      <source src="./assets/videos/3D_Car_Configurator1.mp4" type="video/mp4" />
+    </video>
+  </div>
+  <!-- /.content-wrapper -->
+  <div class="progress-wrap">
+    <svg class="progress-circle svg-content" width="100%" height="100%" viewBox="-1 -1 102 102">
+      <path fill="#540c6e" d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98" />
+    </svg>
+  </div>
+  <script src="./assets/js/plugins.js"></script>
+  <script src="./assets/js/theme.js"></script>
+  <script src="https://vjs.zencdn.net/8.23.4/video.min.js"></script>
+  <script src="assets/js/video_player.js"></script>
+</body>
+<script>
+  AOS.init();
+  const data = {
+    website: {
+      blogSection: {
+        posts: [{
+          id: "MTB_240601",
+          title: "Breaks New Ground with Cutting-Edge AR Marketing for South India Film Industry",
+          blog_image: "./assets/img/blogs/ARC_Pro_Blog.jpg",
+          author_image: "author_image_ashwini_k.jpg",
+          author_name: "Ashwini K",
+          published_date: "June 4, 2024",
+          read_time: "4 min read",
+          content: "The forthcoming mystery crime thriller 'Golam,' a Malayalam movie, has unveiled a groundbreaking interactive Augmented Reality (AR) experience, setting a new precedent in film marketing. This cutting-edge AR initiative is the first of its kind in the South Indian film industry, offering an immersive and interactive experience.%% The AR feature provides a 360-degree immersive experience, enabling viewers to deeply engage with the film’s captivating plot. Users can easily access this experience via a link or by scanning a QR code with their smartphones or tablets, available on both Android and iOS platforms.%% Developed by Mumbai-based Metavian Technologies Pvt Ltd., the AR experience was brought to life by Team Metavian, led by company CEO Mr. Anupam Saikia, Senior Techno-creative Associate Narayan Nair, and Manoj Menon, along with their team. This AR initiative represents a significant milestone not only for 'Golam' but for the entire film industry. The development involved advanced software for image and video editing, 3D modeling, animation, and more, creating a truly immersive experience. The team utilized AI to create realistic renditions, ensuring a seamless and engaging experience. This pioneering effort sets a new standard in movie marketing and communications, offering an unparalleled interactive experience that captivates audiences.%% The innovative AR teaser showcases this groundbreaking technology, providing audiences with a preview of the film’s intriguing storyline and enhancing their engagement through immersive, interactive elements.%% 'Golam' is produced by Anne & Sajeev for Fragrant Nature Film Creations, directed by debutant Samjad, and written by Praveen Viswanath and Samjad. Uday Ramachandran serves as the executive producer, with Vijay as the cinematographer and Aby Salvin Thomas composing the music and background score. Lyrics are written by Vinayak Sasikumar. Mahesh Bhuvanend is the editor, with sound design by Vishnu Govind and sound mixing by Vishnu Sujathan. Pratheesh Krishna is the chief associate director, and Nimesh Tanur is the art director.%% Marketing and communication are handled by Dr. Sangeetha Janachandran (Stories Social). 'Golam' is distributed by Fragrant Nature Film Creations through Sree Priya Combines and will be in theatres from June 7, 2024. For the Golam AR Experience, visit: https://golamar.in.",
+          tags: ["AR", "Technologies", "Innovation", "Film Industry"],
+          category: "AR Marketing",
+          summary: "The Malayalam movie 'Golam' introduces a groundbreaking AR experience, setting a new precedent in South Indian film marketing with immersive and interactive technology.",
+        }, {
+          id: "MTB_240602",
+          title: "Discover Sphere: The Immersive Experience Center in the USA",
+          blog_image: "./assets/img/blogs/Experience Center.jpg",
+          author_image: "author_image_ashwini_k.jpg",
+          author_name: "Ashwini K",
+          published_date: "June 24, 2024",
+          read_time: "6 min read",
+          content: "In the heart of the USA lies a groundbreaking destination that redefines entertainment, learning, and exploration - Sphere, the Immersive Experience Center. This innovative hub is a fusion of cutting-edge technology, creative storytelling, and immersive environments, designed to transport visitors into extraordinary worlds.%% Sphere is more than just an entertainment center; it's a gateway to countless adventures. Whether you're a tech enthusiast, a curious learner, or simply looking for a unique outing, Sphere has something for everyone. From breathtaking virtual reality (VR) experiences to augmented reality (AR) installations, Sphere seamlessly blends the digital and physical realms to create unforgettable moments.%% At Sphere, VR is taken to the next level. Imagine stepping into a fantastical world where you can interact with mythical creatures, explore ancient civilizations, or even journey through space. Sphere's state-of-the-art VR headsets and motion-tracking technology ensure a seamless and hyper-realistic experience. Whether you're battling dragons, solving mysteries, or exploring underwater realms, the possibilities are limitless.%% Sphere's AR experiences are equally mesmerizing. Using cutting-edge AR technology, Sphere overlays digital content onto the physical world, creating interactive and educational experiences that are both fun and informative. Walk through historical events, witness scientific phenomena, or watch as your favorite stories come to life around you. With AR, learning and entertainment are seamlessly intertwined.%% Sphere is home to a variety of interactive exhibits that engage the senses and spark curiosity. From hands-on science experiments to immersive art installations, these exhibits invite visitors to explore, play, and learn. Sphere's interactive exhibits are perfect for families, school groups, and anyone with a thirst for knowledge and adventure.%% Sphere is committed to education, offering a range of programs designed to inspire and educate visitors of all ages. Through workshops, guided tours, and special events, Sphere provides a dynamic learning environment that leverages immersive technology to teach complex concepts in an engaging and accessible way. Topics range from science and technology to history and the arts, ensuring a well-rounded educational experience.%% Sphere regularly hosts events and performances that showcase the best of immersive entertainment. From live concerts enhanced with VR elements to theatrical performances that blend reality and imagination, Sphere's events push the boundaries of traditional entertainment. These experiences are not just watched; they are lived, offering a unique and unforgettable night out.%% After a day of exploration, visitors can relax and recharge at Sphere's dining facilities. The center features a variety of food options, from casual cafes to gourmet restaurants, ensuring there's something to satisfy every palate. Sphere also offers comfortable lounges and relaxation areas, providing a perfect spot to unwind and reflect on the day's adventures.%% Sphere is located in a prime location, easily accessible from major cities and transportation hubs. Visitors are encouraged to check the center's website for the latest information on exhibits, events, and ticketing. Whether you're planning a family outing, a school trip, or a solo adventure, Sphere promises an experience like no other.%% Sphere, the Immersive Experience Center, is a testament to the limitless possibilities of technology and creativity. It offers a unique blend of entertainment, education, and exploration, making it a must-visit destination for anyone looking to experience the future of immersive experiences. Step into Sphere and discover a world where imagination knows no bounds.",
+          tags: ["AR", "Technologies", "Innovation", "Immersive Experience", ],
+          category: "Immersive Experience",
+          summary: "Sphere, the Immersive Experience Center in the USA, combines cutting-edge technology with creative storytelling to offer unforgettable VR and AR experiences for entertainment, learning, and exploration.",
+        }, {
+          id: "MTB_240603",
+          title: "Unveiling the Faro Latest 3D Scanner: Revolutionizing Precision and Innovation",
+          blog_image: "./assets/img/blogs/Unveiling the Faro.jpg",
+          author_image: "author_image_anupam_saikia.jpg",
+          author_name: "Anupam Saikia",
+          published_date: "June 29, 2024",
+          read_time: "4 min read",
+          content: "In the ever-evolving landscape of technology, Faro Technologies continues to set the benchmark for excellence with the introduction of its latest 3D scanners. Known for their precision and cutting-edge solutions, Faro’s newest offerings promise to revolutionize industries ranging from manufacturing to healthcare. Let's delve into what makes models like the Faro Focus Premium and the Faro Freestyle 2 game-changers.%% At the heart of Faro’s latest 3D scanners lies an unparalleled commitment to accuracy. Leveraging state-of-the-art laser technology, models such as the Faro Focus Premium capture minute details with stunning precision. Whether it's for quality control in manufacturing, detailed architectural planning, or intricate medical imaging, the scanner’s accuracy ensures that every measurement is spot-on.%% In today's fast-paced world, time is of the essence. Faro’s new 3D scanners are designed with efficiency in mind, offering rapid scanning capabilities without compromising on quality. The Faro Freestyle 2 handheld scanner, for instance, provides quick, on-the-go scanning, enhancing productivity and allowing for real-time data processing. This speed makes it an invaluable tool for industries that require quick turnarounds.%% One of the standout features of Faro’s latest 3D scanners is their user-friendly interface. Understanding that technology should simplify, not complicate, Faro has developed intuitive software that allows users to operate the scanners with ease. From novice users to seasoned professionals, the learning curve is minimal, ensuring that everyone can harness the power of advanced technology.%% The applications of Faro’s 3D scanners are vast and varied. In the realm of manufacturing, the Faro Focus Premium ensures the highest standards of quality control by providing precise measurements and detecting even the slightest deviations. In architecture and construction, it aids in creating accurate models and blueprints, reducing errors and optimizing project timelines. The healthcare sector benefits from its ability to create detailed anatomical models, enhancing diagnostics and treatment planning.%% Faro understands the demands of fieldwork, which is why their latest 3D scanners are designed to be both portable and durable. The Faro Freestyle 2, with its lightweight construction, ensures easy transport, while its robust build can withstand the rigors of various environments. This portability does not come at the expense of functionality, making it a reliable companion for professionals on the go.%% The latest 3D scanners from Faro come equipped with cutting-edge software that enhances their capabilities. From real-time data processing to seamless integration with other systems, the software ensures that users get the most out of their scanning experience. Advanced features like automated reporting, cloud connectivity, and compatibility with various CAD programs further elevate their utility.%% Investing in Faro’s latest 3D scanners means investing in future-proof technology. As industries continue to evolve, the need for precise and efficient scanning solutions will only grow. Faro’s commitment to innovation ensures that their 3D scanners are equipped to meet the demands of tomorrow, making them a sound investment for businesses looking to stay ahead of the curve.%% In an era where sustainability is paramount, Faro’s 3D scanners stand out with their eco-friendly operation. Designed to minimize energy consumption and reduce waste, these scanners align with global efforts to promote environmental responsibility. Businesses can now achieve their goals without compromising on their commitment to sustainability.%% Faro’s dedication to customer satisfaction goes beyond providing cutting-edge technology. They offer comprehensive support and training programs to ensure that users can fully leverage the capabilities of their 3D scanners. From initial setup to advanced operations, Faro’s team is there every step of the way, providing valuable insights and assistance.%% Faro’s latest 3D scanners, including the Faro Focus Premium and the Faro Freestyle 2, are more than just pieces of technology; they are gateways to unprecedented precision, efficiency, and innovation. By combining advanced laser technology with user-friendly software and robust design, Faro continues to lead the way in 3D scanning solutions. Whether you're in manufacturing, healthcare, construction, or any other industry, Faro’s 3D scanners are indispensable tools that promise to enhance your operations and drive success. Embrace the future of 3D scanning with Faro and experience the difference that precision makes.",
+          tags: ["3D Scanner", "Technologies", "Digital Twin"],
+          category: "3D Scanning Technology",
+          summary: "Faro Technologies introduces its latest 3D scanners, promising to revolutionize industries with unparalleled precision, efficiency, and innovative features.",
+        }, {
+          id: "MTB_240604",
+          title: "Revolutionizing Communication: Voice Cloning and Translation with Machine Learning",
+          blog_image: "./assets/img/blogs/Voice_Cloning.jpg",
+          author_image: "author_image_jane_doe.jpg",
+          author_name: "Jane Doe",
+          published_date: "July 18, 2024",
+          read_time: "5 min read",
+          content: "The rapid advancement of machine learning (ML) has ushered in a new era of communication technologies, with voice cloning and translation standing out as groundbreaking innovations. These technologies are not just transforming how we interact with devices but are also breaking down language barriers, making global communication more accessible and efficient than ever before.%%\n\nVoice cloning technology, powered by sophisticated ML algorithms, enables the creation of highly accurate replicas of a person’s voice. This technology captures the unique characteristics of an individual's voice, including tone, pitch, and speaking style, to generate synthetic speech that sounds remarkably natural.%%",
+          tags: ["Voice Cloning", "Machine Learning", "Communication Technology", ],
+          category: "Communication Technology",
+          summary: "Explore how machine learning is revolutionizing communication through voice cloning and translation technologies, breaking down language barriers and enhancing global communication.",
+        }, ],
+      },
+    },
+  };
+  document.addEventListener("DOMContentLoaded", () => {
+    // fetch("**/assets/data/blogs.json")
+    //   .then((response) => response.json())
+    //   .then((data) => {
+    //     console.log({ data });
+    const parent = document.getElementById("parent_container");
+    parent.classList.add("blog", "grid", "grid-view");
+    const blogContainer = document.createElement("div");
+    blogContainer.classList.add("row", "isotope", "gx-md-8", "gy-8", "mb-8");
+    const blogs = data.website.blogSection.posts;
+    blogs.forEach((blog) => {
+      const blogElement = document.createElement("article");
+      blogElement.classList.add("item", "post", "col-md-6");
+      blogElement.innerHTML = `
+              <div class="card">
+                  <figure class="card-img-top overlay overlay-1 hover-scale">
+                      <a  href="blog-post.html?id=${blog.id}">
+                          <img src="${blog.blog_image}" alt="${blog.title}" />
+                      </a>
+                      <figcaption>
+                          <h5 class="from-top mb-0">Read More</h5>
+                      </figcaption>
+                  </figure>
+                  <div class="card-body">
+                      <div class="post-header">
+                          <div class="post-category">
+                              <a  class="hover" rel="category">${
+                                blog.category
+                              }</a>
+                          </div>
+                          <h2 class="post-title h3 mt-1 mb-3">
+                              <a class="link-dark" href="blog-post.html?id=${
+                                blog.id
+                              }">${blog.title}</a>
+                          </h2>
+                      </div>
+                      <div class="post-content">
+                          <p>${blog.content.substring(
+                            0,
+                            40,
+                          )}... <a href="blog-post.html?id=${
+                            blog.id
+                          }" class="blue pointer">Visit the blog.</a></p>
+                      </div>
+                  </div>
+                  <div class="card-footer">
+                      <ul class="post-meta d-flex mb-0">
+                          <li class="post-date">
+                              <i class="uil uil-calendar-alt"></i><span>${
+                                blog.published_date
+                              }</span>
+                          </li>
+                          <li class="post-comments">
+                              <a ><i class="uil uil-comment"></i>4</a>
+                          </li>
+                          <li class="post-likes ms-auto">
+                              <a ><i class="uil uil-heart-alt"></i>5</a>
+                          </li>
+                      </ul>
+                  </div>
+              </div>
+          `;
+      blogContainer.appendChild(blogElement);
+    });
+    parent.appendChild(blogContainer);
+  });
+  $(function() {
+    $.scrollify({
+      section: ".snap", // Targets all .snap sections except the footer
+      updateHash: false,
+      easing: "easeOutExpo",
+      interstitialSection: ".hero_footer",
+      scrollSpeed: 1100,
+      offset: 0,
+      setHeight: true,
+      touchScroll: true,
+    });
+  });
+  // var swiper = new Swiper(".swiper", {
+  //   direction: "vertical",
+  //   slidesPerView: 1,
+  //   // mousewheel: true,
+  //   pagination: {
+  //     el: ".swiper-pagination",
+  //     clickable: true,
+  //   },
+  //   scrollbar: { draggable: true },
+  //   mousewheel: {
+  //     forceToAxis: true,
+  //     sensitivity: 1,
+  //     releaseOnEdges: true,
+  //   },
+  // });
+  const videoIds = ["myVideo", "myVideo2", "myVideo3", "myVideo4", "myVideo5", "myVideo6", "myVideo7", ];
+  const buttonIds = ["myBtn", "myBtn2", "myBtn3", "myBtn4", "myBtn5", "myBtn6", "myBtn7", ];
+  videoIds.forEach((videoId, index) => {
+    const video = document.getElementById(videoId);
+    const btn = document.getElementById(buttonIds[index]);
+    if (video && btn) {
+      btn.addEventListener("click", () => mySoundFunction(video, btn));
+    } else {
+      console.warn(`Element with ID ${videoId} or ${buttonIds[index]} not found`, );
+    }
+  });
+  const muteAllVideos = () => {
+    const videos = document.querySelectorAll("video");
+    videos.forEach((video) => {
+      video.muted = true;
+    });
+  };
+  const muteAlltoggleBtn = () => {
+    const btns = document.querySelectorAll(".toggleBtn");
+    btns.forEach((btn) => {
+      btn.classList.remove("uil-volume");
+    });
+  };
+
+  function toggleSoundBtn(myBtn) {
+    myBtn.classList.toggle("uil-volume");
+  }
+
+  function toggleSound(videoelm) {
+    videoelm.muted = !videoelm.muted;
+  }
+
+  function mySoundFunction(videoelm, myBtn) {
+    toggleSoundBtn(myBtn);
+    toggleSound(videoelm);
+  }
+
+  function scrollSound(videoelm, myBtn) {
+    muteAllVideos();
+    videoelm.play();
+    videoelm.muted = false;
+    // myBtn.classList.toggle("uil-volume");
+  }
+
+  function scrollFunction(sectionId) {
+    $.scrollify.move(`#${sectionId}`);
+  }
+  const elementIsVisibleInViewport = (el, partiallyVisible = false) => {
+    const {
+      top,
+      bottom
+    } = el.getBoundingClientRect();
+    const {
+      innerHeight
+    } = window;
+    return partiallyVisible ? (top > 0 && top < innerHeight) || (bottom > 0 && bottom < innerHeight) : top >= 0 && bottom <= innerHeight;
+  };
+  const snapElements = document.querySelectorAll(".snapelement");
+  const handleVisibility = (el) => {
+    if (!elementIsVisibleInViewport(el)) return;
+    let videoElm, btn;
+    switch (el.id) {
+      case "MetaRealty":
+        videoElm = document.getElementById("myVideo");
+        btn = document.getElementById("myBtn");
+        break;
+      case "gmc_car":
+        videoElm = document.getElementById("myVideo2");
+        btn = document.getElementById("myBtn2");
+        break;
+      case "Virtual_Fashion":
+        videoElm = document.getElementById("myVideo3");
+        btn = document.getElementById("myBtn3");
+        break;
+      case "Virtual_Mart":
+        videoElm = document.getElementById("myVideo4");
+        btn = document.getElementById("myBtn4");
+        break;
+      case "InteractiveVR":
+        videoElm = document.getElementById("myVideo5");
+        btn = document.getElementById("myBtn5");
+        break;
+      case "ArCampaignPro":
+        videoElm = document.getElementById("myVideo6");
+        btn = document.getElementById("myBtn6");
+        break;
+      case "VirtualMuseum":
+        videoElm = document.getElementById("myVideo7");
+        btn = document.getElementById("myBtn7");
+        break;
+      default:
+        return;
+    }
+    if (videoElm && btn) {
+      muteAllVideos(); // Mute all videos
+      muteAlltoggleBtn(); //Mute all sound toggle btn
+      // btn.classList.add("uil-volume");
+      // scrollSound(videoElm, btn);
+    }
+  };
+  window.addEventListener("scroll", () => {
+    snapElements.forEach(handleVisibility);
+  });
+</script>
+
+</html>

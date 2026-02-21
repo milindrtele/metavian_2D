@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Metavian Technologies - AR, VR & Spatial Computing Partner. We specialize in creating immersive experiences that blend the physical and digital worlds. Our expertise in augmented reality (AR), virtual reality (VR), and spatial computing allows us to deliver innovative solutions for various industries, including education, healthcare, and retail. With a focus on cutting-edge technology and user-centric design, we help businesses harness the power of AR and VR to engage their audiences and drive growth." />
+  <meta name="keywords" content="bootstrap 5, business, corporate, creative, gulp, marketing, minimal, modern, multipurpose, one page, responsive, saas, sass, seo, startup, html5 template, site template" />
+  <meta name="author" content="elemis" />
+  <title>Metavian Technologies - AR, VR & Spatial Computing Partner.</title>
+  <link rel="shortcut icon" href="./assets/img/metavian-Logo_favicon.png" />
+  <link rel="stylesheet" href="./assets/css/plugins.css" />
+  <link rel="stylesheet" href="./assets/css/style.css" />
+  <!-- Add icon library -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+  <!-- AOS animations -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <!-- jquery -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <!-- jquery scrollify -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/scrollify/1.0.21/jquery.scrollify.min.js" integrity="sha512-UyX8JsMsNRW1cYl8BoxpcamonpwU2y7mSTsN0Z52plp7oKo1u92Xqfpv6lOlTyH3yiMXK+gU1jw0DVCsPTfKew==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollToPlugin.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/TextPlugin.min.js"></script>
+  <!-- swiper stylesheet -->
+  <!-- <link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+/> -->
+  <!-- swiper script -->
+  <!-- <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script> -->
+</head>
+
+<body>
+  <div class="content-wrapper">
+    <!-- header -->
+    <header class="wrapper position-relative bg-soft-primary">
+      <nav class="navbar navbar_border position-fixed navbar-expand-lg fancy navbar-light caret-none fixed">
+        <div class="position-absolute bottom-0 w-100 h-100 left-0 navbar_opacity" id="navbar_bg"></div>
+        <div class="container">
+          <div class="navbar-collapse-wrapper position-relative d-flex flex-row flex-nowrap w-100 justify-content-between align-items-center">
+            <div class="navbar-brand w-100 zindex-1">
+              <a href="./index.html">
+                <img class="logo z-3" src="./assets/img/268x52_Logo_Green.png" srcset="./assets/img/268x52_Logo_Green.png 2x" alt="Metavian Logo" />
+              </a>
+            </div>
+            <div class="d-flex flex-row align-items-center zindex-1">
+              <div class="navbar-collapse offcanvas offcanvas-nav offcanvas-start">
+                <!-- <div class="offcanvas-header d-lg-none">
+              <a href="./index.html">
+                <img
+                  class="logo"
+                  src="./assets/img/268x52_Logo_white.png"
+                  srcset="./assets/img/268x52_Logo_white.png 2x"
+                  alt=""
+                />
+              </a>
+              <button
+                type="button"
+                class="btn-close btn-close-white"
+                data-bs-dismiss="offcanvas"
+                aria-label="Close"
+              ></button>
+            </div> -->
+                <div class="offcanvas-body ms-lg-auto d-flex flex-column h-100 pt-4 pt-md-0">
+                  <div style="left: 0" class="position-absolute top-0 bg-primary_black w-100 h-100 d-block d-lg-none opacity-50"></div>
+                  <ul class="navbar-nav d-flex">
+                    <li class="nav-item dropdown pointer">
+                      <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown">About Us</a>
+                      <ul class="dropdown-menu">
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="about-us.html#ourstory">Our Story </a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="about-us.html#visionmission">Mission & Vision</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="about-us.html#whymetavian">Why Metavian</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="about-us.html#ourteam">Team</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="about-us.html#spatialcomputing">Spacial Computing</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="about-us.html#ourservices">Our Services</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" target="_blank" href="https://forms.gle/722KyWjghTCBMWks6">Contact Us </a>
+                        </li>
+                      </ul>
+                    </li>
+                    <li class="nav-item dropdown pointer">
+                      <a href="whatwedo.html" class="nav-link whatwedo" data-bs-toggle="">Our Services</a>
+                    </li>
+                    <li class="nav-item dropdown pointer">
+                      <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Use Cases</a>
+                      <ul class="dropdown-menu">
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="index.html#MetaRealty">MetaRealty</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="index.html#gmc_car">3D Car Configurator</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="index.html#Virtual_Fashion">Fashion-IX</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="index.html#Virtual_Mart">Virtual Mart</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="index.html#InteractiveVR">Virtual Experience Center</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="index.html#ArCampaignPro">AR Campaign Pro</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="index.html#VirtualMuseum">Virtual Museum</a>
+                        </li>
+                      </ul>
+                    </li>
+                    <li class="nav-item dropdown pointer">
+                      <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Technology</a>
+                      <ul class="dropdown-menu">
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="technology.html">Augmented reality</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="technology.html#Virtual_Reality">Virtual Reality</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="technology.html#Digital_Twin">Digital Twin</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="technology.html#Unity_UnReal">Unreal / Unity</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="technology.html#ThreeJS">Three.js</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="technology.html#Babylonjs">Babylon.js</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="technology.html#Artificial_Intelligence">AI & ML</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="technology.html#Web_AR">Web AR</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="technology.html#VisionOS">Vision OS</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="technology.html#Oculus">Oculus</a>
+                        </li>
+                      </ul>
+                    </li>
+                    <li class="nav-item dropdown pointer">
+                      <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Careers</a>
+                      <ul class="dropdown-menu">
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="career.html#position_dpdn">Job Openings </a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="blog.html">Blogs </a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="career.html#position_dpdn">Internships</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="career.html#employees">Employee Stories</a>
+                        </li>
+                        <li class="nav-item">
+                          <a class="dropdown-item" href="career.html#contact">Submission </a>
+                        </li>
+                      </ul>
+                    </li>
+                    <li class="nav-item dropdown pointer">
+                      <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Resources</a>
+                      <ul class="dropdown-menu">
+                        <li class="dropdown dropdown-submenu dropend">
+                          <a class="dropdown-item dropdown-toggle" data-bs-toggle="dropdown">Photo Gallery</a>
+                          <ul class="dropdown-menu">
+                            <li class="nav-item">
+                              <a class="dropdown-item" href="gallery.html">Events</a>
+                            </li>
+                            <li class="nav-item">
+                              <a class="dropdown-item" href="gallery.html">Office Life</a>
+                            </li>
+                          </ul>
+                        </li>
+                        <li class="dropdown dropdown-submenu dropend">
+                          <a class="dropdown-item dropdown-toggle" data-bs-toggle="dropdown">Press</a>
+                          <ul class="dropdown-menu">
+                            <li class="nav-item">
+                              <a style="color: #999" class="dropdown-item">News Articles</a>
+                            </li>
+                            <li class="nav-item">
+                              <a style="color: #999" class="dropdown-item">Media Coverage</a>
+                            </li>
+                            <li class="nav-item">
+                              <a style="color: #999" class="dropdown-item">Press Release</a>
+                            </li>
+                          </ul>
+                        </li>
+                        <li class="dropdown dropdown-submenu dropend">
+                          <a class="dropdown-item dropdown-toggle" data-bs-toggle="dropdown">Events/Workshops</a>
+                          <ul class="dropdown-menu">
+                            <li class="nav-item">
+                              <a class="dropdown-item" style="color: #999">Upcoming Events</a>
+                            </li>
+                            <li class="nav-item">
+                              <a class="dropdown-item" style="color: #999">Past Events</a>
+                            </li>
+                            <li class="nav-item">
+                              <a class="dropdown-item" style="color: #999">Registration</a>
+                            </li>
+                          </ul>
+                        </li>
+                        <li class="dropdown dropdown-submenu dropend">
+                          <a class="dropdown-item dropdown-toggle" data-bs-toggle="dropdown">Downloads</a>
+                          <ul class="dropdown-menu">
+                            <li class="nav-item">
+                              <a class="dropdown-item" href="download.html">Brochure</a>
+                            </li>
+                            <li class="nav-item">
+                              <a class="dropdown-item" href="download.html">Whitepapers</a>
+                            </li>
+                            <li class="nav-item">
+                              <a class="dropdown-item" href="download.html">eBooks</a>
+                            </li>
+                          </ul>
+                        </li>
+                      </ul>
+                    </li>
+                    <li class="nav-item d-flex align-items-center z-index1 py-3 py-lg-0">
+                      <a target="_blank" href="https://calendly.com/we-metanerds/live-product-demo?month=2024-07" class="fs-15 px-3 py-1 header_btn text-black pointer">Schedule a Demo</a>
+                    </li>
+                  </ul>
+                  <!-- /.navbar-nav -->
+                  <div class="offcanvas-footer d-lg-none">
+                    <div>
+                      <a href="mailto:first.last@email.com" class="link-inverse mt-2 text-white position-relative z-1">we@metavian.tech</a>
+                      <p class="text-white position-relative z-1 mb-4"> (+91) 98208 10222 </p>
+                      <nav class="nav social social-white">
+                        <a target="_blank" href="https://x.com/i/flow/login?redirect_after_login=%2FWeMetanerds"><i class="uil uil-x-twitter"></i></a>
+                        <a target="_blank" href="https://www.facebook.com/metaviantech"><i class="uil uil-facebook-f"></i></a>
+                        <a target="_blank" href="https://www.linkedin.com/company/metavian-technologies/"><i class="uil uil-linkedin"></i></a>
+                        <a target="_blank" href="https://www.instagram.com/metaviantech/"><i class="uil uil-instagram"></i></a>
+                        <a target="_blank" href="https://www.youtube.com/@metaviantechnologies"><i class="uil uil-youtube"></i></a>
+                      </nav>
+                      <!-- /.social -->
+                    </div>
+                  </div>
+                  <!-- /.offcanvas-footer -->
+                </div>
+                <!-- /.offcanvas-body -->
+              </div>
+              <!-- /.navbar-collapse -->
+              <div class="navbar-other d-sm-flex d-lg-none w-100 d-flex ms-lg-8">
+                <ul class="navbar-nav flex-row align-items-center ms-auto">
+                  <li class="nav-item d-lg-none">
+                    <button class="hamburger offcanvas-nav-btn">
+                      <span></span>
+                      <span></span>
+                      <span></span>
+                    </button>
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <!-- /.navbar-other -->
+          </div>
+          <!-- /.navbar-collapse-wrapper -->
+          <!-- <div class="nav_menu position-absolute h-75 bg-white">
+        <p>menu</p>
+      </div> -->
+        </div>
+        <!-- <div class="menu_bar w-100 h-50 position-absolute bg-white left-0">
+      <h1>menu bar</h1>
+    </div> -->
+        <!-- /.container -->
+      </nav>
+      <!-- /.navbar -->
+    </header>
+    <script>
+      // const hamburger_wrapper = document.querySelector(".hamburger");
+      // hamburger_wrapper.addEventListener("click", () => {
+      //   hamburger_wrapper.classList.toggle("active");
+      // });
+      const offcanvas = document.querySelector(".offcanvas");
+      const backdrop = document.querySelector(".offcanvas-backdrop");
+      const hamburger = document.querySelector(".hamburger");
+      const hambar = document.querySelectorAll(".hamburger span");
+      const navbar = document.getElementById("navbar_bg");
+      const logo = document.querySelector(".logo");
+      const logosrc = "./assets/img/268x52_Logo_Green.png";
+      // hamburger.addEventListener("click", function () {
+      //   hamburger.classList.toggle("active");
+      // });
+      // Function to remove 'active' class when 'show' class is removed from offcanvas
+      const handleOffcanvasState = () => {
+        if (!offcanvas.classList.contains("show")) {
+          hamburger.classList.toggle("active");
+          if (window.scrollY > 50 && navbar.classList.contains("scrolled")) {
+            return;
+          }
+          navbar.classList.toggle("scrolled");
+          // hambar.forEach((bar) => bar.classList.toggle("hamburger_change"));
+          // logo.src = logosrc;
+        }
+        // else if (!navbar[1].classList.contains("hamburger_change")) {
+        // navbar.classList.remove("scrolled");
+        // hambar.forEach((bar) => bar.classList.remove("hamburger_change"));
+        // navbar.classList.remove("scrolled");
+        // hambar.forEach((bar) => bar.classList.remove("hamburger_change"));
+        // }
+      };
+      // Listen for class changes to the offcanvas element
+      const observer = new MutationObserver(handleOffcanvasState);
+      // Observe changes in attributes (like class) of the offcanvas element
+      observer.observe(offcanvas, {
+        attributes: true,
+        attributeFilter: ["class"]
+      });
+      // Get the navbar element
+      // Function to check if the page is scrolled
+      window.addEventListener("scroll", function() {
+        if (window.scrollY > 50) {
+          navbar.classList.add("scrolled");
+          // hambar.forEach((bar) => bar.classList.add("hamburger_change"));
+        } else if (!offcanvas.classList.contains("show")) {
+          navbar.classList.remove("scrolled");
+          // hambar.forEach((bar) => bar.classList.remove("hamburger_change"));
+        }
+      });
+    </script>
+    <!-- /header -->
+    <section class="wrapper bg-soft-primary pb-10">
+      <div class="">
+        <div class="d-flex position-relative flex-column align-items-center justify-content-center about_hero_img py-7">
+          <span style="color: #adc921" class="fs-30 pb3 about_border_btm mb-3 position-absolute bottom-20"> About Us </span>
+        </div>
+        <div style="background-color: #edecf6">
+          <div id="ourstory" class="container d-flex flex-column align-items-center py-12">
+            <div class="col-12 row align-items-start align-items-start">
+              <div class="col-lg-4 position-relative">
+                <div class="item position-relative z-index2">
+                  <figure class="rounded">
+                    <img class="w-100 h-100 object-fit-contain" src="./assets/img/aboutus/5-our-story.jpg" srcset="../assets/img/aboutus/5-our-story.jpg" alt="" />
+                  </figure>
+                </div>
+                <div class="shape bg-dot yellow w-18 h-18 position-absolute bottom--1rem left--1rem z-index1"></div>
+                <img src="./assets/img/svg/doodle2.svg" class="h-15 position-absolute top--1rem right--1rem z-index2" alt="" />
+              </div>
+              <!--/column -->
+              <div class="col-lg-8 order-lg-2">
+                <span class="fs-30 pb3 about_border_btm mb-3">Our Story</span>
+                <!-- <div class="row gy-3 gx-xl-8"> -->
+                <div class="col-xl-12 mb-3">
+                  <p class="mb-3 fs-15 text-justify"> Metavian Technologies Pvt. Ltd, founded with a vision to build a workforce and ecosystem that evolves alongside the latest technologies, transforms the way people interact with digital content. We focus on the immersive and interactive virtual experience and harness cutting-edge technologies, viz., AR, VR, Mixed Reality and AI to create groundbreaking solutions in the market. Our journey is driven by our immovable determination & commitment to pushing the boundaries of spatial computing and virtual experiences, enabling businesses and individuals to explore new realms of innovation. We are dedicated to seamlessly blending physical and digital worlds, shaping the future of technology engagement. </p>
+                  <br />
+                  <p class="fs-15 text-justify"> Our team of experienced developers and designers collaborates to build innovative applications that engage, educate, and entertain audiences across various industries. </p>
+                </div>
+                <!--/column -->
+                <!-- </div> -->
+                <!--/.row -->
+              </div>
+              <!--/column -->
+            </div>
+          </div>
+        </div>
+        <div id="visionmission" class="container d-flex flex-column align-items-center py-12">
+          <div class="col-12 row align-items-start">
+            <div class="col-lg-4 position-relative order-lg-2">
+              <div class="item position-relative z-index2">
+                <figure class="rounded">
+                  <img class="w-100 h-100 object-fit-contain" src="./assets/img/aboutus/2-mission-vission.jpg" srcset="./assets/img/aboutus/2-mission-vission.jpg" alt="" />
+                </figure>
+              </div>
+              <div class="shape bg-dot fuchsia w-18 h-18 position-absolute bottom--1rem right--1rem z-index1"></div>
+              <img src="./assets/img/svg/doodle5.svg" class="h-15 position-absolute top--1rem left--1rem z-index2" alt="" />
+            </div>
+            <!--/column -->
+            <div class="col-lg-8">
+              <span class="fs-30 pb3 about_border_btm mb-3"> Vision And Mission </span>
+              <!-- <div class="row gy-3 gx-xl-8"> -->
+              <div class="col-xl-12 mb-3">
+                <p class="mb-3 fs-15 text-justify">
+                  <span class="fw-bold">Our Mission:</span> Leveraging technologies to blend the physical and digital realms. In the quest for technological advancement, we continually work towards leveraging technological benefits to modernize services in bettering the world. Our mission is to seamlessly blend the physical and digital realms, creating new experiences and opportunities for growth and innovation using spatial computing, AR, VR, Mixed Reality, and AI. We aim to drive technological progress and provide transformative solutions that enhance engagement, education, and entertainment.
+                </p>
+                <br />
+                <p class="fs-15 text-justify">
+                  <span class="fw-bold">Our Vision:</span> Our vision is to pioneer the integration of immersive technologies into everyday life, creating a future where the physical and digital worlds coexist effortlessly. We aspire to be at the forefront of AR, VR, AI, spatial computing, and virtual production, continuously pushing the boundaries of what is possible and unlocking new opportunities for businesses and individuals alike.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div style="background-color: #edecf6">
+          <div id="whymetavian" class="container d-flex flex-column align-items-center py-12">
+            <div class="col-12 row align-items-start">
+              <div class="col-lg-4 position-relative">
+                <div class="item">
+                  <figure class="rounded">
+                    <img class="w-100 h-100 object-fit-contain" src="./assets/img/aboutus/6-why-metavian.jpg" srcset="./assets/img/aboutus/6-why-metavian.jpg" alt="" />
+                  </figure>
+                </div>
+                <div class="shape bg-dot blue w-18 h-18 position-absolute bottom--1rem left--1rem"></div>
+                <img src="./assets/img/svg/doodle1.svg" class="h-14 position-absolute top--1rem left--1rem" alt="" />
+              </div>
+              <!--/column -->
+              <div class="col-lg-8">
+                <span class="fs-30 pb3 about_border_btm mb-3"> Why Metavian ? </span>
+                <!-- <div class="row gy-3 gx-xl-8"> -->
+                <div class="col-xl-12 mb-3">
+                  <p class="mb-3 fs-15 text-justify"> We are at the forefront of innovation, harnessing the power of cutting-edge Metaverse products to transform the digital landscape of today and tomorrow. Our specialization in developing and integrating Meta’s advanced technologies ensures that our clients benefit from the latest innovations in social media, virtual reality, augmented reality, and more. </p>
+                  <br />
+                  <p class="fs-15 text-justify"> Whether you are a small startup or a large enterprise, our solutions are designed to scale with your business, accommodating growth and evolving needs. We leverage the latest tools and technologies and develop solutions that are effective and also future-proof. We keep you ahead in the competition. </p>
+                </div>
+              </div>
+              <!--/column -->
+              <!-- </div> -->
+              <!--/.row -->
+            </div>
+            <!--/column -->
+          </div>
+        </div>
+        <div id="ourteam" class="container d-flex flex-column align-items-center py-12">
+          <div class="col-12 row align-items-start">
+            <div class="col-lg-4 position-relative order-lg-2">
+              <div class="item position-relative z-index2">
+                <figure class="rounded">
+                  <img class="w-100 h-100 object-fit-contain" src="./assets/img/aboutus/4-our-team.jpg" srcset="../assets/img/aboutus/4-our-team.jpg" alt="" />
+                </figure>
+              </div>
+              <img src="./assets/img/svg/doodle3.svg" class="h-15 position-absolute top--1rem right--1rem z-index2" alt="" />
+              <div class="shape bg-dot sky w-18 h-18 position-absolute bottom--1rem right--1rem z-index1"></div>
+            </div>
+            <!--/column -->
+            <div class="col-lg-8">
+              <span class="fs-30 pb3 about_border_btm mb-3">Our Team</span>
+              <!-- <div class="row gy-3 gx-xl-8"> -->
+              <div class="col-xl-12 mb-3">
+                <p class="fs-15 my-2 text-justify"> Metavian is proud of its dynamic team of experienced developers, designers, and technology experts. The team collaborates to build cutting-edge applications and solutions that drive engagement, education, and entertainment across various industries. Our team’s dedication to innovation and excellence is the cornerstone of our success, enabling us to deliver exceptional results for our clients. </p>
+                <br />
+                <p class="fs-15 text-justify"> We believe in building strong & lasting relationships with our clients. By understanding their challenges and goals, we tailor our solutions to meet their specific needs. Our client-centric approach ensures that we not only meet but exceed our client’s expectations, delivering value, fostering long-term success. We are committed to delivering exceptional results for our clients by adhering to the highest standards of quality and professionalism. Every project we undertake is approached with meticulous attention to detail and a relentless pursuit of perfection. </p>
+              </div>
+            </div>
+          </div>
+          <!--/column -->
+        </div>
+        <div style="background-color: #edecf6">
+          <div id="spatialcomputing" style="background-color: #edecf6" class="container d-flex flex-column align-items-center py-12">
+            <div class="col-12 row align-items-start">
+              <div class="col-lg-4 position-relative">
+                <div class="item position-relative z-index2">
+                  <figure class="rounded">
+                    <img class="w-100 h-100 object-fit-contain" src="./assets/img/aboutus/3-spatial-computing.jpg" srcset="../assets/img/aboutus/3-spatial-computing.jpg" alt="" />
+                  </figure>
+                </div>
+                <div class="shape bg-dot leaf w-18 h-18 position-absolute bottom--1rem left--1rem z-index1"></div>
+                <img src="./assets/img/svg/doodle3.svg" class="h-14 position-absolute top--1rem left--1rem z-index2" alt="" />
+              </div>
+              <!--/column -->
+              <div class="col-lg-8 order-lg-2">
+                <span class="fs-30 pb3 about_border_btm mb-3"> The Spacial Computing Company </span>
+                <!-- <div class="row gy-3 gx-xl-8"> -->
+                <div class="col-xl-12 mb-3">
+                  <p class="mb-3 fs-15 text-justify"> Metavian Technologies Pvt. Ltd. was founded with a vision to build a workforce and ecosystem that evolves alongside the latest technologies, transforming the way people interact with digital content. We focus on immersive and interactive virtual experiences and harness cutting-edge technologies such as AR, VR, Mixed Reality, and AI to create groundbreaking solutions. Our journey is defined by a commitment to pushing the boundaries of spatial computing and virtual experiences, allowing businesses and individuals to explore new realms of innovation. Since our inception, we have been dedicated to seamlessly blending physical and digital worlds, continually shaping the future of technology engagement. </p>
+                  <br />
+                  <p class="fs-15 text-justify">
+                    <span class="fw-bold">Metavian Technologies Pvt. Ltd.</span> specializes in creating immersive and interactive virtual experiences through spatial content and application development, incorporating cutting-edge technologies like AR, VR, Mixed Reality, and AI.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <!--/column -->
+          </div>
+        </div>
+        <div id="ourservices" class="container d-flex flex-column align-items-center py-12">
+          <span class="fs-30 pb3 about_border_btm mb-3"> Our Core Services</span>
+          <div class="row py-5">
+            <div class="col-xl-4 col-md-6 col-12">
+              <div class="single_service_top_icon">
+                <div class="icon">
+                  <img src="./assets/img/aboutus/icons/desktop-min.png" alt="" />
+                </div>
+                <div class="content">
+                  <h4>Custom Development</h4>
+                  <!-- <h4><a href="services-details.html">Web Development</a></h4> -->
+                  <p> There’s more to us than good coding skills. Our unmatched experience makes us stand out from other web development academies. </p>
+                </div>
+              </div>
+            </div>
+            <div class="col-xl-4 col-md-6 col-12">
+              <div class="single_service_top_icon">
+                <div class="icon">
+                  <img src="./assets/img/aboutus/icons/mobile-min.png" alt="" />
+                </div>
+                <div class="content">
+                  <h4>App Development</h4>
+                  <p> We carry more than just good coding skills. Our experience makes us stand out from other web developers. </p>
+                </div>
+              </div>
+            </div>
+            <div class="col-xl-4 col-md-6 col-12">
+              <div class="single_service_top_icon">
+                <div class="icon">
+                  <img src="./assets/img/aboutus/icons/ux-min.png" alt="" />
+                </div>
+                <div class="content">
+                  <h4>UI/UX Design</h4>
+                  <p> Our experienced team builds products for you on time with a clear and effective design process. </p>
+                </div>
+              </div>
+            </div>
+            <div class="col-xl-4 col-md-6 col-12">
+              <div class="single_service_top_icon">
+                <div class="icon">
+                  <img src="./assets/img/aboutus/icons/qa-min.png" alt="" />
+                </div>
+                <div class="content">
+                  <h4>QA & Testing</h4>
+                  <p> Turn to our experts to perform comprehensive, multi-stage testing and audicing of your software. </p>
+                </div>
+              </div>
+            </div>
+            <div class="col-xl-4 col-md-6 col-12">
+              <div class="single_service_top_icon">
+                <div class="icon">
+                  <img src="./assets/img/aboutus/icons/stock-min.png" alt="" />
+                </div>
+                <div class="content">
+                  <h4>IT Consultancy</h4>
+                  <p> We carry more than just good coding skills. Our experience makes us stand out from other web developers. </p>
+                </div>
+              </div>
+            </div>
+            <div class="col-xl-4 col-md-6 col-12">
+              <div class="single_service_top_icon">
+                <div class="icon">
+                  <img src="./assets/img/aboutus/icons/web-min.png" alt="" />
+                </div>
+                <div class="content">
+                  <h4>Dedicated Team</h4>
+                  <p> Over the past decade, our customers succeeded by leveraging Intellect soft’s process of building, motivating. </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+  <!-- /.content-wrapper -->
+  <footer class="hero_footer">
+    <div class="container">
+      <div class="row gy-1 gy-lg-0 py-9 py-md-8">
+        <div class="col-md-4 col-lg-3">
+          <div class="widget text-center text-sm-start">
+            <img style="transform: scaleX(-1)" class="footer_logo" src="./assets/img/service2/Head_skeleton.svg" srcset="./assets/img/service2/Head_skeleton.svg 2x" alt="metavian logo" />
+            <div style="width: 2rem;"></div>
+            <img style="width: 8rem;" class="py-3" src="./assets/img/service2/footer_text_img.png" srcset="./assets/img/service2/footer_text_img.png 2x" alt="footer text image" />
+            <!-- <p class="mb-1 text-black fw-bold text-uppercase">
+ 
+        Step into
+        <br />
+        the future
+        <br />
+        with us!
+      </p> -->
+            <nav style="right: 10px" class="nav d-flex justify-content-sm-start justify-content-center social  position-relative">
+              <a target="_blank" href="https://x.com/i/flow/login?redirect_after_login=%2FWeMetanerds"><i class="uil uil-x-twitter"></i></a>
+              <a target="_blank" href="https://www.facebook.com/metaviantech"><i class="uil uil-facebook-f"></i></a>
+              <a target="_blank" href="https://www.linkedin.com/company/metavian-technologies/"><i class="uil uil-linkedin"></i></a>
+              <a target="_blank" href="https://www.instagram.com/metaviantech/"><i class="uil uil-instagram"></i></a>
+              <a target="_blank" href="https://www.youtube.com/@metaviantechnologies"><i class="uil uil-youtube"></i></a>
+            </nav>
+            <!-- /.social -->
+          </div>
+          <!-- /.widget -->
+        </div>
+        <!-- /column -->
+        <div class="col-md-4 col-lg-3 py-3 py-md-0">
+          <div class="widget text-center text-sm-start">
+            <h4 class="footer_widget widget-title "> Reach Us </h4>
+            <address class="pe-xl-8 pe-xxl-10 text-black fw-bold"> Metavian Technologies Pvt Ltd, <br class="d-block d-md-none" /> C205, Neelkanth Business Park,<br class="d-block d-md-none" />Vidyavihar (W), Mumbai - 400087 </address>
+            <a class="text-black fw-bold" href="mailto:#"><i style="font-size: 24px; margin-right: 4px" class="uil uil-fast-mail footer_icons"></i><span class="text-black">we@metavian.tech</span></a>
+            <br class="" />
+            <a style="position: relative; bottom: 15px" class="text-black fw-bold">
+              <i class="uil uil-phone footer_icons"></i> (+91) 98208 10222 </a>
+          </div>
+          <!-- /.widget -->
+        </div>
+        <!-- /column -->
+        <div class="col-md-4 col-lg-3">
+          <div class="widget text-center text-sm-start">
+            <h4 class="widget-title read_more pointer"> Learn More <i class="uil uil-angle-down fw-bolder d-block d-sm-none"></i>
+            </h4>
+            <ul class="list-unstyled mb-0 hideContnt read_more_content">
+              <a class="d-bock text-black fw-bold fs-md" href="about-us.html">About Us</a>
+              <a class="d-block text-black fw-bold fs-md" target="_blank" href="https://forms.gle/722KyWjghTCBMWks6">Contact Us</a>
+              <a class="d-block text-black fw-bold fs-md" href="about-us.html#our_story">Our Story</a>
+              <a class="d-block text-black fw-bold fs-md" href="career.html">Careers</a>
+              <a class="d-block text-black fw-bold fs-md" href="404.html">Terms of Use</a>
+              <a class="d-block text-black fw-bold fs-md" href="404.html">Privacy Policy</a>
+            </ul>
+            <!-- <ul
+        class="list-unstyled text-reset mb-0 d-block d-md-none"
+      >
+        <li class="nav-item dropdown pointer">
+          <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown"
+            >Learn More</a
+          >
+          <ul class="dropdown-menu">
+            <li class="nav-item">
+              <a class="dropdown-item" href="index.html#MetaRealty"
+                >MetaRealty</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="dropdown-item" href="index.html#gmc_car"
+                >3D Car Configurator</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="dropdown-item" href="index.html#Virtual_Fashion"
+                >Fashion-IX</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="dropdown-item" href="index.html#Virtual_Mart"
+                >Virtual Mart</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="dropdown-item" href="index.html#InteractiveVR"
+                >Virtual Experience Center</a
+              >
+            </li>
+
+            <li class="nav-item">
+              <a class="dropdown-item" href="index.html#ArCampaignPro"
+                >AR Campaign Pro</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="dropdown-item" href="index.html#VirtualMuseum"
+                >Virtual Museum</a
+              >
+            </li>
+          </ul>
+        </li>
+      </ul> -->
+          </div>
+          <!-- /.widget -->
+        </div>
+        <!-- /column -->
+        <div class="col-md-12 col-lg-3 pt-0 pt-sm-2 pt-md-0">
+          <div class="widget">
+            <h4 class="widget-title "> Our Newsletter </h4>
+            <p class="mb-5 text-black fw-bold d-none d-md-block"> Subscribe to our newsletter to get our news and deals delivered to you. </p>
+            <div class="newsletter-wrapper">
+              <!-- Begin Mailchimp Signup Form -->
+              <div id="mc_embed_signup2">
+                <form id="mc-embedded-subscribe-form2" name="mc-embedded-subscribe-form" class="validate " target="_blank" novalidate>
+                  <div id="mc_embed_signup_scroll2">
+                    <div class="mc-field-group input-group form-floating">
+                      <input type="email" value="" name="EMAIL" class="required email form-control" placeholder="Email Address" id="mce-EMAIL2" />
+                      <label for="mce-EMAIL2">Email Address</label>
+                      <input type="submit" value="Join" name="subscribe" id="mc-embedded-subscribe2" class="btn " style="color: #fff; background-color: #999" />
+                    </div>
+                    <div id="mce-responses2" class="clear">
+                      <div class="response" id="mce-error-response2" style="display: none"></div>
+                      <div class="response" id="mce-success-response2" style="display: none"></div>
+                    </div>
+                    <!-- real people should not fill this in and expect good things - do not remove this or risk form bot signups-->
+                    <div style="position: absolute; left: -5000px" aria-hidden="true">
+                      <input type="text" name="b_ddc180777a163e0f9f66ee014_4b1bcfa0bc" tabindex="-1" value="" />
+                    </div>
+                    <div class="clear"></div>
+                  </div>
+                </form>
+              </div>
+              <!--End mc_embed_signup-->
+            </div>
+            <!-- /.newsletter-wrapper -->
+          </div>
+          <!-- /.widget -->
+        </div>
+        <!-- /column -->
+        <script>
+          const readMore = document.querySelector(".read_more");
+          const readMoreContent = document.querySelector(".read_more_content");
+          readMore.addEventListener("click", () => {
+            console.log("clicked");
+            readMoreContent.classList.toggle("hideContnt");
+          });
+        </script>
+      </div>
+      <!--/.row -->
+    </div>
+    <div class="sub_footer list-unstyled px-5 py-1 w-100">
+      <!-- <div class="d-flex flex-row">
+    <li class="sub_footer_items px-2 fs-13 fw-light text-gray">
+      Privacy Policy
+    </li>
+    <li
+      class="mx-1 fs-13 fw-light pointer-event sub_footer_items px-2 text-gray"
+    >
+      Terms of Use
+    </li>
+  </div> -->
+      <p class="mb-0 fs-13 mt-md-0 text-black txt-black text-center fw-light text-gray"> © 2025 Metavian Technologies Pvt Ltd,<br class="d-block d-sm-none" /> All rights reserved </p>
+    </div>
+    <!-- /.container -->
+  </footer>
+  <div class="progress-wrap">
+    <svg class="progress-circle svg-content" width="100%" height="100%" viewBox="-1 -1 102 102">
+      <path fill="#540c6e" d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98" />
+    </svg>
+  </div>
+  <script src="./assets/js/plugins.js"></script>
+  <script src="./assets/js/theme.js"></script>
+</body>
+
+</html>
